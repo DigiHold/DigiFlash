@@ -1,0 +1,21 @@
+@import "_base.css";
+@import "_typography.css";
+@import "_blocks.css";
+@import "_button.css";
+@import "_header.css";
+@import "_footer.css";
+@import "_posts.css";
+@import "_comments.css";
+@import "_form.css";
+@import "_responsive.css";
+
+.has-global-padding > .alignfull {
+    margin-left: calc(-100vw / 2 + 100% / 2);
+    margin-right: calc(-100vw / 2 + 100% / 2);
+    width: 100vw;
+}
+
+:where(.editor-styles-wrapper)
+    .wp-block-query-pagination.block-editor-block-list__layout {
+    margin-top: 3rem;
+}

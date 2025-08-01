@@ -1,0 +1,7 @@
+.wp-block-list li {
+    margin-bottom: 0.5rem;
+}
+
+.wp-block-list li::marker {
+    color: var(--wp--preset--color--primary);
+}

@@ -1,0 +1,66 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "title": "Nature's Call",
+    "version": 2,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "name": "Primary",
+                    "slug": "primary",
+                    "color": "#22C55E"
+                },
+                {
+                    "name": "Primary Dark",
+                    "slug": "primary-dark",
+                    "color": "#15803D"
+                },
+                {
+                    "name": "Dark",
+                    "slug": "dark",
+                    "color": "#2a3e31"
+                },
+                {
+                    "name": "Accent",
+                    "slug": "accent",
+                    "color": "#a5fdc5"
+                },
+                {
+                    "name": "Accent Light",
+                    "slug": "accent-light",
+                    "color": "#ccfdde"
+                },
+                {
+                    "name": "Background",
+                    "slug": "background",
+                    "color": "#edfbf2"
+                },
+                {
+                    "name": "Light",
+                    "slug": "light",
+                    "color": "#f6fff9"
+                },
+                {
+                    "name": "Text Muted",
+                    "slug": "text-muted",
+                    "color": "#6c8274"
+                },
+                {
+                    "name": "Neutral",
+                    "slug": "neutral",
+                    "color": "#E5E5E5"
+                },
+                {
+                    "name": "Success",
+                    "slug": "success",
+                    "color": "#16A34A"
+                },
+                {
+                    "name": "Error",
+                    "slug": "error",
+                    "color": "#FE5252"
+                }
+            ]
+        }
+    }
+}

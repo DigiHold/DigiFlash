@@ -1,0 +1,8 @@
+.wp-block-code code {
+    background-color: var(--wp--preset--color--light);
+    color: var(--wp--preset--color--dark);
+    padding: 1rem;
+    border-radius: 0.375rem;
+    font-family: "Courier New", Courier, monospace;
+    overflow-x: auto;
+}

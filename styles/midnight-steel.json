@@ -1,0 +1,66 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "title": "Midnight Steel",
+    "version": 2,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "name": "Primary",
+                    "slug": "primary",
+                    "color": "#6B7280"
+                },
+                {
+                    "name": "Primary Dark",
+                    "slug": "primary-dark",
+                    "color": "#4B5563"
+                },
+                {
+                    "name": "Dark",
+                    "slug": "dark",
+                    "color": "#282f3c"
+                },
+                {
+                    "name": "Accent",
+                    "slug": "accent",
+                    "color": "#a6c4ff"
+                },
+                {
+                    "name": "Accent Light",
+                    "slug": "accent-light",
+                    "color": "#cfdfff"
+                },
+                {
+                    "name": "Background",
+                    "slug": "background",
+                    "color": "#ecf1fb"
+                },
+                {
+                    "name": "Light",
+                    "slug": "light",
+                    "color": "#f6f9ff"
+                },
+                {
+                    "name": "Text Muted",
+                    "slug": "text-muted",
+                    "color": "#6d7482"
+                },
+                {
+                    "name": "Neutral",
+                    "slug": "neutral",
+                    "color": "#E5E7EB"
+                },
+                {
+                    "name": "Success",
+                    "slug": "success",
+                    "color": "#16A34A"
+                },
+                {
+                    "name": "Error",
+                    "slug": "error",
+                    "color": "#FE5252"
+                }
+            ]
+        }
+    }
+}

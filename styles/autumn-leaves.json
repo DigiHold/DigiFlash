@@ -1,0 +1,66 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "title": "Autumn Leaves",
+    "version": 2,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "name": "Primary",
+                    "slug": "primary",
+                    "color": "#ffb343"
+                },
+                {
+                    "name": "Primary Dark",
+                    "slug": "primary-dark",
+                    "color": "#db9a39"
+                },
+                {
+                    "name": "Dark",
+                    "slug": "dark",
+                    "color": "#40382d"
+                },
+                {
+                    "name": "Accent",
+                    "slug": "accent",
+                    "color": "#fed9a4"
+                },
+                {
+                    "name": "Accent Light",
+                    "slug": "accent-light",
+                    "color": "#feecd1"
+                },
+                {
+                    "name": "Background",
+                    "slug": "background",
+                    "color": "#fffaf2"
+                },
+                {
+                    "name": "Light",
+                    "slug": "light",
+                    "color": "#fff9f0"
+                },
+                {
+                    "name": "Text Muted",
+                    "slug": "text-muted",
+                    "color": "#514a41"
+                },
+                {
+                    "name": "Neutral",
+                    "slug": "neutral",
+                    "color": "#E5E5E5"
+                },
+                {
+                    "name": "Success",
+                    "slug": "success",
+                    "color": "#16A34A"
+                },
+                {
+                    "name": "Error",
+                    "slug": "error",
+                    "color": "#FE5252"
+                }
+            ]
+        }
+    }
+}

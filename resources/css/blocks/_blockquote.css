@@ -1,0 +1,12 @@
+.wp-block-quote {
+    border-left: 4px solid var(--wp--preset--color--primary);
+    padding-left: 1.5rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    color: var(--wp--preset--color--text-muted);
+}
+
+.wp-block-quote cite {
+    color: var(--wp--preset--color--dark);
+    font-weight: 500;
+}

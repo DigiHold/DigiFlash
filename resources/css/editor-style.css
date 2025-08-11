@@ -9,6 +9,14 @@
 @import "_form.css";
 @import "_responsive.css";
 
+body .block-editor-block-list__layout.is-root-container > * {
+    margin-block-start: 0;
+}
+
+.block-editor-block-list__layout.is-root-container > .is-layout-constrained {
+    max-width: 100%;
+}
+
 .has-global-padding > .alignfull {
     margin-left: calc(-100vw / 2 + 100% / 2);
     margin-right: calc(-100vw / 2 + 100% / 2);

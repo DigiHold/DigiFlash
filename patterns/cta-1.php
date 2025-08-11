@@ -2,7 +2,7 @@
 /**
  * Title: Simple Centered CTA
  * Slug: digiflash/cta-1
- * Categories: cta
+ * Categories: call-to-action
  * Keywords: cta, call to action, centered, simple, clean
  * Description: A clean and simple centered call-to-action section with bold messaging and prominent button
  */

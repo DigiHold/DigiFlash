@@ -49,25 +49,9 @@
         },
         "color": {
             "custom": true,
-            "customDuotone": true,
             "customGradient": true,
             "defaultGradients": true,
             "defaultPalette": true,
-            "duotone": [
-                {
-                    "colors": ["var(--wp--preset--color--primary)", "#ffffff"],
-                    "slug": "primary-and-white",
-                    "name": "Primary and white"
-                },
-                {
-                    "colors": [
-                        "var(--wp--preset--color--primary-dark)",
-                        "var(--wp--preset--color--background)"
-                    ],
-                    "slug": "primary-dark-and-background",
-                    "name": "Primary dark and background"
-                }
-            ],
             "gradients": [
                 {
                     "slug": "primary-gradient",
@@ -89,42 +73,42 @@
                 {
                     "name": "Primary",
                     "slug": "primary",
-                    "color": "#7091e6"
+                    "color": "#e74c3c"
                 },
                 {
                     "name": "Primary Dark",
                     "slug": "primary-dark",
-                    "color": "#3d52a0"
+                    "color": "#c0392b"
                 },
                 {
                     "name": "Dark",
                     "slug": "dark",
-                    "color": "#27293b"
+                    "color": "#2c3e50"
                 },
                 {
                     "name": "Accent",
                     "slug": "accent",
-                    "color": "#8697c4"
+                    "color": "#CA8080"
                 },
                 {
                     "name": "Accent Light",
                     "slug": "accent-light",
-                    "color": "#adbbda"
+                    "color": "#D9ABAB"
                 },
                 {
                     "name": "Background",
                     "slug": "background",
-                    "color": "#ede8f5"
+                    "color": "#F5E9E9"
                 },
                 {
                     "name": "Light",
                     "slug": "light",
-                    "color": "#f8faff"
+                    "color": "#FFF7F7"
                 },
                 {
                     "name": "Text Muted",
                     "slug": "text-muted",
-                    "color": "#716c80"
+                    "color": "#655e5e"
                 },
                 {
                     "name": "Neutral",

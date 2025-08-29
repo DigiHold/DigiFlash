@@ -19,7 +19,7 @@
                 <!-- wp:group {"style":{"spacing":{"padding":{"top":"0.75rem","bottom":"0.75rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"30px","width":"1px"},"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"borderColor":"primary","backgroundColor":"background","textColor":"primary","fontSize":"small","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group has-primary-color has-background-background-color has-text-color has-background has-primary-border-color has-border-color has-small-font-size" style="border-width:1px;border-radius:30px;padding-top:0.75rem;padding-right:1.5rem;padding-bottom:0.75rem;padding-left:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:0.05em">
                     <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
-                    <p style="margin-top:0;margin-bottom:0">Our Team</p>
+                    <p style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Our Team', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -27,11 +27,11 @@
             <!-- /wp:group -->
 
             <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontWeight":"700","lineHeight":"1.2"}},"textColor":"dark","fontSize":"xx-large"} -->
-            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2">Meet the People Behind <span style="background: var(--wp--preset--gradient--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">DigiFlash</span></h2>
+            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2"><?php esc_html_e( 'Meet the People Behind', 'digiflash' ); ?> <span style="background: var(--wp--preset--gradient--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"><?php esc_html_e( 'DigiFlash', 'digiflash' ); ?></span></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.7","fontWeight":"400"}},"textColor":"text-muted","fontSize":"large"} -->
-            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.7;font-weight:400">Our passionate team of designers, developers, and digital strategists work together to create exceptional web experiences.</p>
+            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.7;font-weight:400"><?php esc_html_e( 'Our passionate team of designers, developers, and digital strategists work together to create exceptional web experiences.', 'digiflash' ); ?></p>
             <!-- /wp:paragraph -->
         </div>
         <!-- /wp:group -->
@@ -42,22 +42,22 @@
             <div class="wp-block-column">
                 <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|40"},"border":{"radius":"1.5rem"}},"backgroundColor":"light","className":"team-member","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group team-member has-light-background-color has-background" style="border-radius:1.5rem;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-                    <!-- wp:image {"align":"center","width":"150px","height":"150px","scale":"cover","sizeSlug":"thumbnail","style":{"border":{"radius":"50%"}}} -->
-                    <figure class="wp-block-image aligncenter size-thumbnail is-resized" style="border-radius:50%"><img src="https://i.pravatar.cc/150?img=1" alt="Sarah Johnson"/></figure>
+                    <!-- wp:image {"align":"center","width":"150px","height":"150px","aspectRatio":"1","scale":"cover","sizeSlug":"full","style":{"border":{"radius":"50%"}}} -->
+                    <figure class="wp-block-image aligncenter size-full is-resized has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/person-1.webp" alt="<?php esc_attr_e( 'Sarah Johnson', 'digiflash' ); ?>" style="border-radius:50%;aspect-ratio:1;object-fit:cover;width:150px;height:150px"/></figure>
                     <!-- /wp:image -->
 
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700">Sarah Johnson</h3>
+                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700"><?php esc_html_e( 'Sarah Johnson', 'digiflash' ); ?></h3>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"primary","fontSize":"small"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em">Creative Director</p>
+                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em"><?php esc_html_e( 'Creative Director', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Sarah brings 8+ years of design expertise to every project, ensuring beautiful and functional user experiences.</p>
+                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Sarah brings 8+ years of design expertise to every project, ensuring beautiful and functional user experiences.', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:social-links {"iconColor":"white","iconColorValue":"#ffffff","iconBackgroundColor":"primary","iconBackgroundColorValue":"primary","size":"has-small-icon-size","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
@@ -78,22 +78,22 @@
             <div class="wp-block-column">
                 <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|40"},"border":{"radius":"1.5rem"}},"backgroundColor":"light","className":"team-member","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group team-member has-light-background-color has-background" style="border-radius:1.5rem;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-                    <!-- wp:image {"align":"center","width":"150px","height":"150px","scale":"cover","sizeSlug":"thumbnail","style":{"border":{"radius":"50%"}}} -->
-                    <figure class="wp-block-image aligncenter size-thumbnail is-resized" style="border-radius:50%"><img src="https://i.pravatar.cc/150?img=2" alt="Marcus Chen"/></figure>
+                    <!-- wp:image {"align":"center","width":"150px","height":"150px","aspectRatio":"1","scale":"cover","sizeSlug":"full","style":{"border":{"radius":"50%"}}} -->
+                    <figure class="wp-block-image aligncenter size-full is-resized has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/person-2.webp" alt="<?php esc_attr_e( 'Marcus Chen', 'digiflash' ); ?>" style="border-radius:50%;aspect-ratio:1;object-fit:cover;width:150px;height:150px"/></figure>
                     <!-- /wp:image -->
 
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700">Marcus Chen</h3>
+                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700"><?php esc_html_e( 'Marcus Chen', 'digiflash' ); ?></h3>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"primary","fontSize":"small"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em">Lead Developer</p>
+                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em"><?php esc_html_e( 'Lead Developer', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Marcus specializes in performance optimization and clean code architecture, making DigiFlash lightning fast.</p>
+                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Marcus specializes in performance optimization and clean code architecture, making DigiFlash lightning fast.', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:social-links {"iconColor":"white","iconColorValue":"#ffffff","iconBackgroundColor":"primary","iconBackgroundColorValue":"primary","size":"has-small-icon-size","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
@@ -114,22 +114,22 @@
             <div class="wp-block-column">
                 <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|40"},"border":{"radius":"1.5rem"}},"backgroundColor":"light","className":"team-member","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group team-member has-light-background-color has-background" style="border-radius:1.5rem;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-                    <!-- wp:image {"align":"center","width":"150px","height":"150px","scale":"cover","sizeSlug":"thumbnail","style":{"border":{"radius":"50%"}}} -->
-                    <figure class="wp-block-image aligncenter size-thumbnail is-resized" style="border-radius:50%"><img src="https://i.pravatar.cc/150?img=3" alt="Emma Rodriguez"/></figure>
+                    <!-- wp:image {"align":"center","width":"150px","height":"150px","aspectRatio":"1","scale":"cover","sizeSlug":"full","style":{"border":{"radius":"50%"}}} -->
+                    <figure class="wp-block-image aligncenter size-full is-resized has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/person-3.webp" alt="<?php esc_attr_e( 'Emma Rodriguez', 'digiflash' ); ?>" style="border-radius:50%;aspect-ratio:1;object-fit:cover;width:150px;height:150px"/></figure>
                     <!-- /wp:image -->
 
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"large"} -->
-                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700">Emma Rodriguez</h3>
+                        <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-large-font-size" style="font-weight:700"><?php esc_html_e( 'Emma Rodriguez', 'digiflash' ); ?></h3>
                         <!-- /wp:heading -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"primary","fontSize":"small"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em">UX Strategist</p>
+                        <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.05em"><?php esc_html_e( 'UX Strategist', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Emma focuses on user research and creating intuitive experiences that drive engagement and conversions.</p>
+                        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Emma focuses on user research and creating intuitive experiences that drive engagement and conversions.', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:social-links {"iconColor":"white","iconColorValue":"#ffffff","iconBackgroundColor":"primary","iconBackgroundColorValue":"primary","size":"has-small-icon-size","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
@@ -153,18 +153,18 @@
             <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
             <div class="wp-block-group">
                 <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700","lineHeight":"1.2"}},"textColor":"white","fontSize":"x-large"} -->
-                <h3 class="wp-block-heading has-text-align-center has-white-color has-text-color has-x-large-font-size" style="font-weight:700;line-height:1.2">Want to Join Our Team?</h3>
+                <h3 class="wp-block-heading has-text-align-center has-white-color has-text-color has-x-large-font-size" style="font-weight:700;line-height:1.2"><?php esc_html_e( 'Want to Join Our Team?', 'digiflash' ); ?></h3>
                 <!-- /wp:heading -->
 
                 <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"background"} -->
-                <p class="has-text-align-center has-background-color has-text-color" style="line-height:1.6">We're always looking for talented individuals who share our passion for creating exceptional digital experiences.</p>
+                <p class="has-text-align-center has-background-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'We\'re always looking for talented individuals who share our passion for creating exceptional digital experiences.', 'digiflash' ); ?></p>
                 <!-- /wp:paragraph -->
 
                 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
                 <div class="wp-block-buttons" style="margin-top:var(--wp--preset--spacing--50)">
                     <!-- wp:button {"backgroundColor":"white","textColor":"primary","style":{"border":{"radius":"50px"},"spacing":{"padding":{"top":"1rem","bottom":"1rem","left":"2.5rem","right":"2.5rem"}},"typography":{"fontWeight":"600"}}} -->
                     <div class="wp-block-button">
-                        <a class="wp-block-button__link has-primary-color has-white-background-color has-text-color has-background wp-element-button" style="border-radius:50px;padding-top:1rem;padding-right:2.5rem;padding-bottom:1rem;padding-left:2.5rem;font-weight:600">View Open Positions</a>
+                        <a class="wp-block-button__link has-primary-color has-white-background-color has-text-color has-background wp-element-button" style="border-radius:50px;padding-top:1rem;padding-right:2.5rem;padding-bottom:1rem;padding-left:2.5rem;font-weight:600"><?php esc_html_e( 'View Open Positions', 'digiflash' ); ?></a>
                     </div>
                     <!-- /wp:button -->
                 </div>

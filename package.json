@@ -6,13 +6,15 @@
     "text_domain": "digiflash",
     "license": "GPL-2.0",
     "scripts": {
-        "css-style": "cross-env NODE_ENV=production postcss ./resources/css/style.css -o ./assets/css/style.css",
+        "css-style": "cross-env NODE_ENV=development postcss ./resources/css/style.css -o ./assets/css/style.css",
+        "css-style-min": "cross-env NODE_ENV=production postcss ./resources/css/style.css -o ./assets/css/style.min.css",
         "watch:css-style": "cross-env NODE_ENV=development postcss ./resources/css/style.css -o ./assets/css/style.css --watch",
-        "css-editor": "cross-env NODE_ENV=production postcss ./resources/css/editor-style.css -o ./assets/css/editor-style.css",
+        "css-editor": "cross-env NODE_ENV=development postcss ./resources/css/editor-style.css -o ./assets/css/editor-style.css",
+        "css-editor-min": "cross-env NODE_ENV=production postcss ./resources/css/editor-style.css -o ./assets/css/editor-style.min.css",
         "watch:css-editor": "cross-env NODE_ENV=development postcss ./resources/css/editor-style.css -o ./assets/css/editor-style.css --watch",
-        "build": "npm run css-style && npm run css-editor",
+        "build": "npm run css-style && npm run css-style-min && npm run css-editor && npm run css-editor-min",
         "watch": "cross-env NODE_ENV=development concurrently \"npm run watch:css-style\" \"npm run watch:css-editor\"",
-        "pack": "npm run build && find . -name '.DS_Store' -type f -delete && zip -r digiflash.zip . -x '*node_modules*' -x '*/node_modules/*' -x '*/.*' -x '*.DS_Store' -x '*__MACOSX*' -x 'package.json' -x 'package-lock.json' -x 'postcss.config.js' -x 'composer.json' -x 'composer.lock' -x 'CONTRIBUTING.md' -x 'README.md' -x '.gitattributes' -x '.gitignore' -x '.prettierignore' -x 'prettier.config.mjs' -x 'phpcs.xml' -x '.git/*' -x '.git/**/*'",
+        "pack": "npm run build && find . -name '.DS_Store' -type f -delete && zip -r digiflash.zip . -x '*node_modules*' -x '*/node_modules/*' -x '*/.*' -x '*.DS_Store' -x '*__MACOSX*' -x 'package.json' -x 'package-lock.json' -x 'postcss.config.js' -x 'composer.json' -x 'composer.lock' -x 'CONTRIBUTING.md' -x 'README.md' -x '.gitattributes' -x '.gitignore' -x '.prettierignore' -x 'prettier.config.mjs' -x 'phpcs.xml' -x '.git/*' -x '.git/**/*' -x 'resources/*'",
         "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,scss,md}\""
     },
     "devDependencies": {

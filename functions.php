@@ -46,6 +46,9 @@ if ( ! function_exists( 'digiflash_styles' ) ) :
 	 * Enqueues styles and scripts.
 	 */
 	function digiflash_styles() {
+		// Use minified CSS in production, unminified in development
+		$css_suffix = ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) ? '' : '.min';
+
 		wp_enqueue_style(
 			'digiflash-style',
 			get_stylesheet_uri(),
@@ -55,7 +58,7 @@ if ( ! function_exists( 'digiflash_styles' ) ) :
 
 		wp_enqueue_style(
 			'digiflash-css',
-			trailingslashit( get_template_directory_uri() ) . 'assets/css/style.css',
+			trailingslashit( get_template_directory_uri() ) . 'assets/css/style' . $css_suffix . '.css',
 			array(),
 			wp_get_theme()->get( 'Version' )
 		);
@@ -69,7 +72,9 @@ if ( ! function_exists( 'digiflash_editor_style' ) ) :
 	 * Enqueues editor-style.css in the editors.
 	 */
 	function digiflash_editor_style() {
-		add_editor_style( get_parent_theme_file_uri( 'assets/css/editor-style.css' ) );
+		// Use minified CSS in production, unminified in development
+		$css_suffix = ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) ? '' : '.min';
+		add_editor_style( get_parent_theme_file_uri( 'assets/css/editor-style' . $css_suffix . '.css' ) );
 	}
 endif;
 add_action( 'after_setup_theme', 'digiflash_editor_style' );

@@ -1,4 +1,19 @@
 *** DigiFlash Changelog ***
 
+v1.0.4
+- Fixed: Small issues
+
+v1.0.3
+- Fixed: Skip link issue
+- Fixed: Main tag missing on templates
+- Fixed: Unminified CSS files
+- Fixed: Small issues
+
+v1.0.2
+- Fixed: Content links issue
+
+v1.0.1
+- Minor fixes
+
 v1.0.0
 - Initial release

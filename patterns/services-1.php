@@ -19,7 +19,7 @@
                 <!-- wp:group {"style":{"spacing":{"padding":{"top":"0.75rem","bottom":"0.75rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"30px","width":"1px"},"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"borderColor":"primary","backgroundColor":"background","textColor":"primary","fontSize":"small","layout":{"type":"constrained"}} -->
                 <div class="wp-block-group has-primary-color has-background-background-color has-text-color has-background has-primary-border-color has-border-color has-small-font-size" style="border-width:1px;border-radius:30px;padding-top:0.75rem;padding-right:1.5rem;padding-bottom:0.75rem;padding-left:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:0.05em">
                     <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
-                    <p style="margin-top:0;margin-bottom:0">Our Services</p>
+                    <p style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Our Services', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -27,11 +27,11 @@
             <!-- /wp:group -->
 
             <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontWeight":"700","lineHeight":"1.2"}},"textColor":"dark","fontSize":"xx-large"} -->
-            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2">Solutions Tailored for Your <span style="background: var(--wp--preset--gradient--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Success</span></h2>
+            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2"><?php esc_html_e( 'Solutions Tailored for Your', 'digiflash' ); ?> <span style="background: var(--wp--preset--gradient--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"><?php esc_html_e( 'Success', 'digiflash' ); ?></span></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.7","fontWeight":"400"}},"textColor":"text-muted","fontSize":"large"} -->
-            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.7;font-weight:400">From concept to execution, we provide comprehensive services designed to help your business thrive in the digital landscape.</p>
+            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.7;font-weight:400"><?php esc_html_e( 'From concept to execution, we provide comprehensive services designed to help your business thrive in the digital landscape.', 'digiflash' ); ?></p>
             <!-- /wp:paragraph -->
         </div>
         <!-- /wp:group -->
@@ -51,11 +51,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700">Web Development</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700"><?php esc_html_e( 'Web Development', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Custom websites and web applications built with modern technologies. Responsive, fast, and scalable solutions for your business needs.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Custom websites and web applications built with modern technologies. Responsive, fast, and scalable solutions for your business needs.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:separator {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"accent-light","className":"is-style-wide"} -->
@@ -65,15 +65,15 @@
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Custom Design</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Custom Design', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Mobile Responsive</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Mobile Responsive', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ SEO Optimized</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ SEO Optimized', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->
@@ -95,11 +95,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700">Digital Marketing</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700"><?php esc_html_e( 'Digital Marketing', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Strategic digital marketing campaigns that drive engagement and conversions. From social media to PPC, we cover all channels.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Strategic digital marketing campaigns that drive engagement and conversions. From social media to PPC, we cover all channels.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:separator {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"accent-light","className":"is-style-wide"} -->
@@ -109,15 +109,15 @@
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Social Media Strategy</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Social Media Strategy', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ PPC Advertising</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ PPC Advertising', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Analytics & Reporting</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Analytics & Reporting', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->
@@ -139,11 +139,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"700"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700">Security & Maintenance</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:700"><?php esc_html_e( 'Security & Maintenance', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Comprehensive security monitoring and maintenance services to keep your website secure, updated, and performing at its best.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Comprehensive security monitoring and maintenance services to keep your website secure, updated, and performing at its best.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:separator {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"accent-light","className":"is-style-wide"} -->
@@ -153,15 +153,15 @@
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
                     <div class="wp-block-group">
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ 24/7 Monitoring</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ 24/7 Monitoring', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Regular Backups</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Regular Backups', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
 
                         <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","fontSize":"0.875rem"}},"textColor":"primary"} -->
-                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem">✓ Performance Optimization</p>
+                        <p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600;font-size:0.875rem"><?php esc_html_e( '✓ Performance Optimization', 'digiflash' ); ?></p>
                         <!-- /wp:paragraph -->
                     </div>
                     <!-- /wp:group -->

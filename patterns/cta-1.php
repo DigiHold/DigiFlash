@@ -13,11 +13,11 @@
     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained","contentSize":"700px"}} -->
     <div class="wp-block-group">
         <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontWeight":"700","lineHeight":"1.2","letterSpacing":"-0.01em"}},"textColor":"dark","fontSize":"xx-large"} -->
-        <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2;letter-spacing:-0.01em">Ready to Transform Your Website?</h2>
+        <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2;letter-spacing:-0.01em"><?php esc_html_e( 'Ready to Transform Your Website?', 'digiflash' ); ?></h2>
         <!-- /wp:heading -->
 
         <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6","fontSize":"1.25rem"}},"textColor":"text-muted"} -->
-        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6;font-size:1.25rem">Join thousands of users who have already upgraded their digital presence with DigiFlash. Get started today and see the difference.</p>
+        <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6;font-size:1.25rem"><?php esc_html_e( 'Join thousands of users who have already upgraded their digital presence with DigiFlash. Get started today and see the difference.', 'digiflash' ); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
@@ -33,7 +33,7 @@
         <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
         <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
             <!-- wp:paragraph {"style":{"typography":{"fontSize":"0.875rem"}},"textColor":"accent"} -->
-            <p class="has-accent-color has-text-color" style="font-size:0.875rem">✓ No credit card required • ✓ 14-day free trial • ✓ Cancel anytime</p>
+            <p class="has-accent-color has-text-color" style="font-size:0.875rem"><?php esc_html_e( '✓ No credit card required • ✓ 14-day free trial • ✓ Cancel anytime', 'digiflash' ); ?></p>
             <!-- /wp:paragraph -->
         </div>
         <!-- /wp:group -->

@@ -15,15 +15,15 @@
         <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","contentSize":"700px"}} -->
         <div class="wp-block-group">
             <!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.1em"}},"textColor":"primary","fontSize":"small"} -->
-            <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.1em">Why Choose DigiFlash</p>
+            <p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;text-transform:uppercase;letter-spacing:0.1em"><?php esc_html_e( 'Why Choose DigiFlash', 'digiflash' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontWeight":"700","lineHeight":"1.2"}},"textColor":"dark","fontSize":"xx-large"} -->
-            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2">Powerful Features for Modern Websites</h2>
+            <h2 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-xx-large-font-size" style="font-weight:700;line-height:1.2"><?php esc_html_e( 'Powerful Features for Modern Websites', 'digiflash' ); ?></h2>
             <!-- /wp:heading -->
 
             <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted","fontSize":"large"} -->
-            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.6">Everything you need to create stunning, professional websites that engage your visitors and grow your business.</p>
+            <p class="has-text-align-center has-text-muted-color has-text-color has-large-font-size" style="line-height:1.6"><?php esc_html_e( 'Everything you need to create stunning, professional websites that engage your visitors and grow your business.', 'digiflash' ); ?></p>
             <!-- /wp:paragraph -->
         </div>
         <!-- /wp:group -->
@@ -43,11 +43,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">Lightning Fast</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'Lightning Fast', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Optimized for speed with clean code and minimal resource usage. Your site will load instantly, keeping visitors engaged.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Optimized for speed with clean code and minimal resource usage. Your site will load instantly, keeping visitors engaged.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -67,11 +67,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">Full Site Editing</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'Full Site Editing', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Complete control over every aspect of your site. Customize headers, footers, and templates with the powerful block editor.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Complete control over every aspect of your site. Customize headers, footers, and templates with the powerful block editor.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -91,11 +91,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">SEO Optimized</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'SEO Optimized', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Built with search engines in mind. Clean markup, fast loading times, and semantic structure help you rank higher.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Built with search engines in mind. Clean markup, fast loading times, and semantic structure help you rank higher.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -119,11 +119,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">Responsive Design</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'Responsive Design', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Perfect on every device. Mobile-first approach ensures your content looks amazing on phones, tablets, and desktops.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Perfect on every device. Mobile-first approach ensures your content looks amazing on phones, tablets, and desktops.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -143,11 +143,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">Easy to Use</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'Easy to Use', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">No coding required. Intuitive drag-and-drop interface makes building professional websites accessible to everyone.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'No coding required. Intuitive drag-and-drop interface makes building professional websites accessible to everyone.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->
@@ -167,11 +167,11 @@
                     <!-- /wp:group -->
 
                     <!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontWeight":"600"}},"textColor":"dark","fontSize":"x-large"} -->
-                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600">Block Patterns</h3>
+                    <h3 class="wp-block-heading has-text-align-center has-dark-color has-text-color has-x-large-font-size" style="font-weight:600"><?php esc_html_e( 'Block Patterns', 'digiflash' ); ?></h3>
                     <!-- /wp:heading -->
 
                     <!-- wp:paragraph {"align":"center","style":{"typography":{"lineHeight":"1.6"}},"textColor":"text-muted"} -->
-                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6">Pre-designed page sections ready to use. Mix and match patterns to create unique layouts in minutes, not hours.</p>
+                    <p class="has-text-align-center has-text-muted-color has-text-color" style="line-height:1.6"><?php esc_html_e( 'Pre-designed page sections ready to use. Mix and match patterns to create unique layouts in minutes, not hours.', 'digiflash' ); ?></p>
                     <!-- /wp:paragraph -->
                 </div>
                 <!-- /wp:group -->

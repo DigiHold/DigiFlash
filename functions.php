@@ -11,6 +11,57 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
+// Load admin classes
+if ( is_admin() ) {
+	require_once get_template_directory() . '/includes/class-digiflash-review-notice.php';
+	require_once get_template_directory() . '/includes/class-digiflash-dashboard.php';
+}
+
+// Add Get DigiFlash Pro button to Site Editor
+function digiflash_enqueue_site_editor_pro_button( $hook_suffix ) {
+	// Only load on site editor page
+	if ( 'site-editor.php' !== $hook_suffix ) {
+		return;
+	}
+
+	// Only show if pro is not active
+	if ( class_exists( 'DigiFlash_Pro' ) ) {
+		return;
+	}
+
+	// Only show to users who can manage options
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+
+	$suffix = ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) ? '' : '.min';
+
+	wp_enqueue_style(
+		'digiflash-site-editor-pro',
+		get_template_directory_uri() . '/assets/css/admin/site-editor-pro' . $suffix . '.css',
+		array(),
+		wp_get_theme()->get( 'Version' )
+	);
+
+	wp_enqueue_script(
+		'digiflash-site-editor-pro',
+		get_template_directory_uri() . '/assets/js/admin/site-editor-pro' . $suffix . '.js',
+		array(),
+		wp_get_theme()->get( 'Version' ),
+		true
+	);
+
+	wp_localize_script(
+		'digiflash-site-editor-pro',
+		'digiflashProBtn',
+		array(
+			'url' => 'https://digihold.click/digiflash-pro-editor',
+			'text' => __( 'Upgrade', 'digiflash' ),
+		)
+	);
+}
+add_action( 'admin_enqueue_scripts', 'digiflash_enqueue_site_editor_pro_button' );
+
 // Adds theme support.
 if ( ! function_exists( 'digiflash_theme_support' ) ) :
 	/**

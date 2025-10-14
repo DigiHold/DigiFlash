@@ -146,12 +146,12 @@ class DigiFlash_Dashboard {
 					'ajax_url' => admin_url( 'admin-ajax.php' ),
 					'nonce' => wp_create_nonce( 'digiflash_plugin_action' ),
 					'strings' => array(
-						'installing' => __( 'Installing...', 'digiflash-pro' ),
-						'activating' => __( 'Activating...', 'digiflash-pro' ),
-						'install_plugin' => __( 'Install Plugin', 'digiflash-pro' ),
-						'activate_plugin' => __( 'Activate Plugin', 'digiflash-pro' ),
-						'learn_more' => __( 'Learn More', 'digiflash-pro' ),
-						'error' => __( 'An error occurred. Please try again.', 'digiflash-pro' ),
+						'installing' => __( 'Installing...', 'digiflash' ),
+						'activating' => __( 'Activating...', 'digiflash' ),
+						'install_plugin' => __( 'Install Plugin', 'digiflash' ),
+						'activate_plugin' => __( 'Activate Plugin', 'digiflash' ),
+						'learn_more' => __( 'Learn More', 'digiflash' ),
+						'error' => __( 'An error occurred. Please try again.', 'digiflash' ),
 					),
 				)
 			);
@@ -198,7 +198,7 @@ class DigiFlash_Dashboard {
 		if ( ! isset( $this->plugins[ $plugin_key ] ) ) {
 			return array(
 				'status' => 'unknown',
-				'button_text' => __( 'Unknown', 'digiflash-pro' ),
+				'button_text' => __( 'Unknown', 'digiflash' ),
 				'button_class' => 'button-secondary',
 			);
 		}

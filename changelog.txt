@@ -1,5 +1,11 @@
 *** DigiFlash Changelog ***
 
+v1.0.5
+- Added: Dashboard with useful links like documentation and support
+- Added: Notice after a while to rate the theme
+- Added: Pro button to upgrade
+- Fixed: Small issues
+
 v1.0.4
 - Fixed: Small issues
 

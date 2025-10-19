@@ -9,7 +9,7 @@
         grid-template-columns: 1fr;
     }
 
-    .wp-block-columns,
+    .wp-block-columns:not(.is-not-stacked-on-mobile),
     .wp-block-media-text {
         flex-direction: column;
     }

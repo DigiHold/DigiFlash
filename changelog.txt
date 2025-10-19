@@ -1,5 +1,14 @@
 *** DigiFlash Changelog ***
 
+v1.0.6
+- Added: New Hero pattern
+- Added: New About pattern
+- Added: New Contact pattern
+- Added: New Testimonial pattern
+- Added: New Brand pattern
+- Added: New CTA pattern
+- Added: New Pricing pattern
+
 v1.0.5
 - Added: Dashboard with useful links like documentation and support
 - Added: Notice after a while to rate the theme

@@ -55,7 +55,7 @@ function digiflash_enqueue_site_editor_pro_button( $hook_suffix ) {
 		'digiflash-site-editor-pro',
 		'digiflashProBtn',
 		array(
-			'url' => 'https://digihold.click/digiflash-pro-editor',
+			'url' => 'https://digihold.me/pricing/',
 			'text' => __( 'Upgrade', 'digiflash' ),
 		)
 	);

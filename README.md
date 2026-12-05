@@ -56,7 +56,7 @@ Then activate the theme from WordPress admin.
 
 ## Documentation
 
-For detailed documentation and tutorials, visit: [https://docs.digiflash.me/](https://docs.digiflash.me/)
+For detailed documentation and tutorials, visit: [https://digihold.me/docs/digiflash/(https://digihold.me/docs/digiflash/)
 
 ## Contributing
 
@@ -85,7 +85,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 Need help? Here's how to get support:
 
--   **Documentation**: [https://docs.digiflash.me/](https://docs.digiflash.me/)
+-   **Documentation**: [https://digihold.me/docs/digiflash/(https://digihold.me/docs/digiflash/)
 -   **Issues**: Please report bugs on the [GitHub Issues page](../../issues)
 -   **Community**: Join discussions in the [Discussions tab](../../discussions)
 

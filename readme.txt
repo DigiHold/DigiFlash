@@ -37,4 +37,4 @@ All images and resources used in this theme are either created by the theme auth
 
 == Support ==
 
-For documentation, please visit: https://docs.digiflash.me/
+For documentation, please visit: https://digihold.me/docs/digiflash/

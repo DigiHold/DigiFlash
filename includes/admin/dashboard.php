@@ -119,7 +119,7 @@ $is_pro_active = $dashboard->is_digiflash_pro_active();
 						<p><?php esc_html_e( 'Get many premium patterns, AI content writer, and advanced code snippets', 'digiflash' ); ?></p>
 					</div>
 					<div class="digiflash-pro-banner-action">
-						<a href="https://digihold.click/pro-banner" class="digiflash-pro-banner-btn" target="_blank" rel="noopener noreferrer">
+						<a href="https://digihold.me/pricing/" class="digiflash-pro-banner-btn" target="_blank" rel="noopener noreferrer">
 							<?php esc_html_e( 'Get Pro', 'digiflash' ); ?>
 							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
 								<path d="M5 12h14M12 5l7 7-7 7"/>
@@ -148,7 +148,7 @@ $is_pro_active = $dashboard->is_digiflash_pro_active();
 							<div class="digiflash-resource-content">
 								<p><?php esc_html_e( 'Step-by-step guides to help you get the most out of DigiFlash.', 'digiflash' ); ?></p>
 								<div class="digiflash-link-wrapper">
-									<a href="https://digihold.click/digiflash-docs" target="_blank" class="digiflash-link">
+									<a href="https://digihold.me/docs/digiflash/" target="_blank" class="digiflash-link">
 										<span><?php esc_html_e( 'View Documentation', 'digiflash' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -166,7 +166,7 @@ $is_pro_active = $dashboard->is_digiflash_pro_active();
 							<div class="digiflash-resource-content">
 								<p><?php esc_html_e( 'Get help from our dedicated team whenever you face an issue.', 'digiflash' ); ?></p>
 								<div class="digiflash-link-wrapper">
-									<a href="https://digihold.click/digiflash-support" target="_blank" class="digiflash-link">
+									<a href="https://digihold.me/contact/" target="_blank" class="digiflash-link">
 										<span><?php esc_html_e( 'Get Support', 'digiflash' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -184,7 +184,7 @@ $is_pro_active = $dashboard->is_digiflash_pro_active();
 							<div class="digiflash-resource-content">
 								<p><?php esc_html_e( 'Connect with other users and developers to share ideas and solutions.', 'digiflash' ); ?></p>
 								<div class="digiflash-link-wrapper">
-									<a href="https://digihold.click/digiflash-fb" target="_blank" class="digiflash-link">
+									<a href="https://www.facebook.com/groups/digihold" target="_blank" class="digiflash-link">
 										<span><?php esc_html_e( 'Connect with Us', 'digiflash' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -202,7 +202,7 @@ $is_pro_active = $dashboard->is_digiflash_pro_active();
 							<div class="digiflash-resource-content">
 								<p><?php esc_html_e( 'Enjoying DigiFlash? Show your support by leaving a review.', 'digiflash' ); ?></p>
 								<div class="digiflash-link-wrapper">
-									<a href="https://digihold.click/digiflash-reviews" target="_blank" class="digiflash-link">
+									<a href="https://wordpress.org/support/theme/digiflash/reviews/#new-post" target="_blank" class="digiflash-link">
 										<span><?php esc_html_e( 'Leave a Review', 'digiflash' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>

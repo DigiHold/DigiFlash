@@ -38,12 +38,3 @@ All images and resources used in this theme are either created by the theme auth
 == Support ==
 
 For documentation, please visit: https://digihold.me/docs/digiflash/
-
-== Changelog ==
-
-= 1.1.0 - December 7, 2026 =
-* Added: A new DigiFlash screen under Appearance, with what to change in the Site Editor and the plugins made for the theme.
-* Added: The screens of DigiFlash Pro 1.1.0 open as tabs of this screen, under the same header.
-* Updated: The review notice and the footer of the DigiFlash screen no longer ask for five stars.
-* Security: Installing or activating a recommended plugin from the dashboard now checks the request and the role of the person who clicks.
-* Fixed: Opening a Pro tab without DigiFlash Pro no longer shows a blank page.

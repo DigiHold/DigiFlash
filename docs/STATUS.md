@@ -21,10 +21,9 @@ One plan for the four products, kept here; `~/Documents/GitHub/DigiFusion/docs/S
 
 ## Left to do
 
-1. **Theme versions on WordPress.org.** Themes are released by upload at https://wordpress.org/themes/upload/ (not SVN). Upload zips with the theme folder at their root: `~/Downloads/digiflash.1.1.0.zip` and `~/Downloads/digifusion.1.2.0.zip` (rebuild: `npm run pack`, then zip the files inside a folder named after the slug).
+1. **Theme review on WordPress.org.** DigiFlash 1.1.0 and DigiFusion 1.2.0 were uploaded on 2026-12-07 (automated scan: Pass) and wait for the review: https://themes.trac.wordpress.org/ticket/303500 and https://themes.trac.wordpress.org/ticket/303501. Answer the reviewer there if asked. Themes are released by upload at https://wordpress.org/themes/upload/, with the theme folder at the root of the zip, never by SVN.
 2. **AI writer with a real key.** Tested with refused keys only (no cost). One draft with the owner's OpenAI key and one with Anthropic, on a short length.
 3. **Pattern images of DigiFlash Pro.** 40 images load from two stock photo sites (Plugin Check, Offloading). Bundling them in the plugin or the media library would clear it.
-4. **Push** the commits of the four repositories when the owner asks.
 
 ## Done
 

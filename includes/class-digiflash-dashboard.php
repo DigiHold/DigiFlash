@@ -74,17 +74,20 @@ class DigiFlash_Dashboard {
 	 * Add admin menu.
 	 */
 	public function add_admin_menu() {
-		add_submenu_page(
-			'themes.php',
-			__( 'DigiFlash', 'digiflash' ),
-			__( 'DigiFlash', 'digiflash' ),
-			'manage_options',
-			'digiflash',
-			array( $this, 'render_dashboard_page' )
-		);
+		// Check if dashboard should be shown
+		if ( apply_filters( 'digiflash_dashboard', true ) ) {
+			add_submenu_page(
+				'themes.php',
+				__( 'DigiFlash', 'digiflash' ),
+				__( 'DigiFlash', 'digiflash' ),
+				'manage_options',
+				'digiflash',
+				array( $this, 'render_dashboard_page' )
+			);
+		}
 
-		// Only show "Get DigiFlash Pro" if pro version is not active
-		if ( ! $this->is_digiflash_pro_active() ) {
+		// Only show "Get DigiFlash Pro" if pro version is not active and promo is enabled
+		if ( ! $this->is_digiflash_pro_active() && apply_filters( 'digiflash_promo', true ) ) {
 			add_submenu_page(
 				'themes.php',
 				__( 'Get DigiFlash Pro', 'digiflash' ),
@@ -104,8 +107,8 @@ class DigiFlash_Dashboard {
 	public function enqueue_admin_assets( $hook_suffix ) {
 		$suffix = ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) ? '' : '.min';
 
-		// Get DigiFlash Pro button
-		if ( ! $this->is_digiflash_pro_active() ) {
+		// Get DigiFlash Pro button.
+		if ( ! $this->is_digiflash_pro_active() && apply_filters( 'digiflash_promo', true ) ) {
 			wp_enqueue_style(
 				'digiflash-get-pro',
 				get_template_directory_uri() . '/assets/css/admin/get-pro' . $suffix . '.css',
@@ -122,8 +125,8 @@ class DigiFlash_Dashboard {
 			);
 		}
 
-		// Only enqueue on our dashboard pages
-		if ( 'appearance_page_digiflash' === $hook_suffix ) {
+		// Only enqueue on our dashboard pages.
+		if ( 'appearance_page_digiflash' === $hook_suffix && apply_filters( 'digiflash_dashboard', true ) ) {
 			wp_enqueue_style(
 				'digiflash-dashboard',
 				get_template_directory_uri() . '/assets/css/admin/admin' . $suffix . '.css',
@@ -427,5 +430,7 @@ class DigiFlash_Dashboard {
 	}
 }
 
-// Initialize
-DigiFlash_Dashboard::get_instance();
+// Initialize dashboard if enabled.
+if ( apply_filters( 'digiflash_dashboard', true ) ) {
+	DigiFlash_Dashboard::get_instance();
+}

@@ -17,19 +17,24 @@ if ( is_admin() ) {
 	require_once get_template_directory() . '/includes/class-digiflash-dashboard.php';
 }
 
-// Add Get DigiFlash Pro button to Site Editor
+// Add Get DigiFlash Pro button to Site Editor.
 function digiflash_enqueue_site_editor_pro_button( $hook_suffix ) {
-	// Only load on site editor page
+	// Only load on site editor page.
 	if ( 'site-editor.php' !== $hook_suffix ) {
 		return;
 	}
 
-	// Only show if pro is not active
+	// Only show if pro is not active.
 	if ( class_exists( 'DigiFlash_Pro' ) ) {
 		return;
 	}
 
-	// Only show to users who can manage options
+	// Only show if promo is enabled.
+	if ( ! apply_filters( 'digiflash_promo', true ) ) {
+		return;
+	}
+
+	// Only show to users who can manage options.
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
 	}

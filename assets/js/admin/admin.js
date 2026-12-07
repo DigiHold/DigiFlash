@@ -2,156 +2,114 @@
   // resources/js/admin/admin.js
   (function() {
     "use strict";
-    document.addEventListener("DOMContentLoaded", function() {
-      document.addEventListener("click", function(e) {
-        if (e.target.closest(".digiflash-plugin-action")) {
-          e.preventDefault();
-          const button = e.target.closest(".digiflash-plugin-action");
-          const plugin = button.dataset.plugin;
-          const action = button.dataset.action;
-          if (button.dataset.url) {
-            window.open(button.dataset.url, "_blank");
+    const vars = window.digiflashVars || { strings: {} };
+    const post = (action, plugin) => {
+      const body = new FormData();
+      body.append("action", action);
+      body.append("plugin", plugin);
+      body.append("nonce", vars.nonce);
+      return fetch(vars.ajax_url, { method: "POST", body, credentials: "same-origin" }).then((response) => response.json());
+    };
+    const initPlugins = () => {
+      document.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-plugin-action]");
+        if (!button) {
+          return;
+        }
+        const row = button.closest("li");
+        const state = row.querySelector("[data-plugin-state]");
+        const message = button.closest("section").querySelector("[data-plugin-message]");
+        const install = "install" === button.dataset.pluginAction;
+        const label = button.textContent;
+        button.disabled = true;
+        button.textContent = install ? vars.strings.installing : vars.strings.activating;
+        message.hidden = true;
+        post(install ? "digiflash_install_plugin" : "digiflash_activate_plugin", button.dataset.plugin).then((result) => {
+          if (!result.success) {
+            throw new Error(typeof result.data === "string" ? result.data : vars.strings.error);
+          }
+          state.textContent = vars.strings.active;
+          button.remove();
+        }).catch((error) => {
+          message.textContent = error.message || vars.strings.error;
+          message.hidden = false;
+          button.disabled = false;
+          button.textContent = label;
+        });
+      });
+    };
+    const initForms = () => {
+      document.querySelectorAll("form[data-digiflash-form]").forEach((form) => {
+        const button = form.querySelector('.digiflash-form-actions [type="submit"]');
+        const status = form.querySelector(".digiflash-save-status");
+        let dirty = false;
+        if (!button) {
+          return;
+        }
+        button.disabled = true;
+        const changed = () => {
+          if (dirty) {
             return;
           }
-          button.disabled = true;
-          const spanElement = button.querySelector("span");
-          const originalText = spanElement.textContent;
-          if (action === "install") {
-            spanElement.textContent = digiflashVars.strings.installing;
-            installPlugin(plugin, button, originalText);
-          } else if (action === "activate") {
-            spanElement.textContent = digiflashVars.strings.activating;
-            activatePlugin(plugin, button, originalText);
+          dirty = true;
+          button.disabled = false;
+          if (status) {
+            status.textContent = vars.strings.unsaved || "";
           }
-        }
+        };
+        form.addEventListener("input", changed);
+        form.addEventListener("change", changed);
+        form.addEventListener("submit", () => {
+          dirty = false;
+        });
+        window.addEventListener("beforeunload", (event) => {
+          if (dirty) {
+            event.preventDefault();
+            event.returnValue = "";
+          }
+        });
       });
-      function installPlugin(plugin, button, originalText) {
-        const formData = new FormData();
-        formData.append("action", "digiflash_install_plugin");
-        formData.append("plugin", plugin);
-        formData.append("nonce", digiflashVars.nonce);
-        fetch(digiflashVars.ajax_url, {
-          method: "POST",
-          body: formData
-        }).then((response) => response.json()).then((data) => {
-          if (data.success) {
-            showNotification(data.data.message, "success");
-            updateButton(button, data.data.status, plugin);
-          } else {
-            showNotification(data.data || digiflashVars.strings.error, "error");
-            resetButton(button, originalText);
-          }
-        }).catch((error) => {
-          console.error("Error:", error);
-          showNotification(digiflashVars.strings.error, "error");
-          resetButton(button, originalText);
-        });
-      }
-      function activatePlugin(plugin, button, originalText) {
-        const formData = new FormData();
-        formData.append("action", "digiflash_activate_plugin");
-        formData.append("plugin", plugin);
-        formData.append("nonce", digiflashVars.nonce);
-        fetch(digiflashVars.ajax_url, {
-          method: "POST",
-          body: formData
-        }).then((response) => response.json()).then((data) => {
-          if (data.success) {
-            showNotification(data.data.message, "success");
-            updateButton(button, data.data.status, plugin);
-          } else {
-            showNotification(data.data || digiflashVars.strings.error, "error");
-            resetButton(button, originalText);
-          }
-        }).catch((error) => {
-          console.error("Error:", error);
-          showNotification(digiflashVars.strings.error, "error");
-          resetButton(button, originalText);
-        });
-      }
-      function updateButton(button, status, plugin) {
-        button.disabled = false;
-        button.classList.remove("button-primary", "button-secondary");
-        button.classList.add(status.button_class);
-        button.querySelector("span").textContent = status.button_text;
-        if (status.status === "active") {
-          button.dataset.action = "learn_more";
-          button.dataset.url = status.url;
-        } else if (status.status === "inactive") {
-          button.dataset.action = "activate";
-          delete button.dataset.url;
-        } else {
-          button.dataset.action = "install";
-          delete button.dataset.url;
+    };
+    const initSecrets = () => {
+      document.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-show-secret]");
+        if (!button) {
+          return;
         }
-      }
-      function resetButton(button, originalText) {
-        button.disabled = false;
-        button.querySelector("span").textContent = originalText;
-      }
-      function showNotification(message, type) {
-        const existingNotifications = document.querySelectorAll(".digiflash-notification");
-        existingNotifications.forEach((notification) => notification.remove());
-        const notificationClass = type === "success" ? "notice-success" : "notice-error";
-        const notificationHTML = `
-                <div class="notice ${notificationClass} is-dismissible digiflash-notification" style="margin: 1rem 0;">
-                    <p>${message}</p>
-                    <button type="button" class="notice-dismiss">
-                        <span class="screen-reader-text">Dismiss this notice.</span>
-                    </button>
-                </div>
-            `;
-        const adminContent = document.querySelector(".digiflash-admin-content");
-        if (adminContent) {
-          adminContent.insertAdjacentHTML("beforebegin", notificationHTML);
-          const newNotification = adminContent.previousElementSibling;
-          if (newNotification && newNotification.classList.contains("digiflash-notification")) {
-            const dismissButton = newNotification.querySelector(".notice-dismiss");
-            dismissButton.addEventListener("click", function() {
-              fadeOut(newNotification, 300, function() {
-                newNotification.remove();
-              });
-            });
-            if (type === "success") {
-              setTimeout(function() {
-                if (newNotification && newNotification.parentNode) {
-                  fadeOut(newNotification, 300, function() {
-                    newNotification.remove();
-                  });
-                }
-              }, 5e3);
-            }
-          }
+        const input = document.getElementById(button.dataset.showSecret);
+        if (!input) {
+          return;
         }
-      }
-      function fadeOut(element, duration, callback) {
-        element.style.transition = `opacity ${duration}ms`;
-        element.style.opacity = "0";
-        setTimeout(function() {
-          if (callback) callback();
-        }, duration);
-      }
-      function checkPluginStatus() {
-        const pluginButtons = document.querySelectorAll(".digiflash-plugin-action");
-        pluginButtons.forEach(function(button) {
-          const plugin = button.dataset.plugin;
-          const formData = new FormData();
-          formData.append("action", "digiflash_get_plugin_status");
-          formData.append("plugin", plugin);
-          formData.append("nonce", digiflashVars.nonce);
-          fetch(digiflashVars.ajax_url, {
-            method: "POST",
-            body: formData
-          }).then((response) => response.json()).then((data) => {
-            if (data.success) {
-              updateButton(button, data.data.status, plugin);
-            }
-          }).catch((error) => {
-            console.error("Error checking plugin status:", error);
-          });
+        const show = "password" === input.type;
+        input.type = show ? "text" : "password";
+        button.textContent = show ? button.dataset.labelHide : button.dataset.labelShow;
+        button.setAttribute("aria-pressed", show ? "true" : "false");
+      });
+    };
+    const initConditions = () => {
+      const rows = document.querySelectorAll("[data-show-when]");
+      const update = () => {
+        rows.forEach((row) => {
+          const field = document.querySelector(`[name="${row.dataset.showWhen}"]:checked, select[name="${row.dataset.showWhen}"]`);
+          const value = field ? field.value : "";
+          row.hidden = row.dataset.showValue ? value !== row.dataset.showValue : !field;
         });
+      };
+      if (rows.length) {
+        document.addEventListener("change", update);
+        update();
       }
-      checkPluginStatus();
-    });
+    };
+    const init = () => {
+      initPlugins();
+      initForms();
+      initSecrets();
+      initConditions();
+    };
+    if ("loading" === document.readyState) {
+      document.addEventListener("DOMContentLoaded", init);
+    } else {
+      init();
+    }
   })();
 })();

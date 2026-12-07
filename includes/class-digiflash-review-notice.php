@@ -102,28 +102,22 @@ class DigiFlash_Review_Notice {
 				<p class="digiflash-review-text">
 					<?php
 					printf(
-						/* translators: %1$s: Plugin review link */
-						esc_html__( 'Do you like %2$sDigiFlash%3$s? Please consider leaving a 5-star review %4$s&#9733;&#9733;&#9733;&#9733;&#9733;%5$s on %6$sWordPress.org%7$s to help us spread the word!', 'digiflash' ),
-						'https://wordpress.org/support/theme/digiflash/reviews/#new-post',
-						'<strong>',
-						'</strong>',
-						'<a href="https://wordpress.org/support/theme/digiflash/reviews/#new-post" target="_blank" rel="noopener noreferrer">',
-						'</a>',
-						'<a href="https://wordpress.org/support/theme/digiflash/reviews/#new-post" target="_blank" rel="noopener noreferrer">',
-						'</a>'
+						/* translators: %s: link to the reviews of DigiFlash on WordPress.org */
+						esc_html__( 'You have used DigiFlash for at least two weeks. If it helps you, %s helps other people find it.', 'digiflash' ),
+						'<a href="https://wordpress.org/support/theme/digiflash/reviews/#new-post" target="_blank" rel="noopener noreferrer">' . esc_html__( 'a review on WordPress.org', 'digiflash' ) . '</a>'
 					);
 					?>
 				</p>
 
 				<p class="digiflash-review-buttons">
 					<a href="https://wordpress.org/support/theme/digiflash/reviews/#new-post" class="button digiflash-leave-review" target="_blank">
-						<?php esc_html_e( 'Leave a Review', 'digiflash' ); ?>
+						<?php esc_html_e( 'Write a review', 'digiflash' ); ?>
 					</a>
 					<a href="#" class="button digiflash-dismiss-review-notice" data-permanent="true">
-						<?php esc_html_e( 'Already Done', 'digiflash' ); ?>
+						<?php esc_html_e( 'I already did', 'digiflash' ); ?>
 					</a>
 					<a href="#" class="button digiflash-dismiss-review-notice digiflash-later-review">
-						<?php esc_html_e( 'Maybe Later', 'digiflash' ); ?>
+						<?php esc_html_e( 'Ask me later', 'digiflash' ); ?>
 					</a>
 				</p>
 			</div>

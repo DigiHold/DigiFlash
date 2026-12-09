@@ -1,5 +1,10 @@
 *** DigiFlash Changelog ***
 
+v1.2.0
+- Added: Three mobile menus for the Navigation block on WordPress 7.0 and newer, Light, Dark and Side drawer, picked under Overlay template in the settings of the menu. They show the menu of your header with its submenus open.
+- Fixed: Submenu links inside a mobile menu now have space between them.
+- Updated: Tested with WordPress 7.2 and marked as compatible.
+
 v1.1.0
 - Added: A new DigiFlash screen under Appearance, with what to change in the Site Editor and the plugins made for the theme.
 - Added: The screens of DigiFlash Pro 1.1.0 open as tabs of this screen, under the same header.

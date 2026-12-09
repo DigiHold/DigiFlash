@@ -267,3 +267,170 @@ if ( ! function_exists( 'digiflash_excerpt_more' ) ) :
 	}
 endif;
 add_filter( 'excerpt_more', 'digiflash_excerpt_more' );
+
+// Mobile menu overlays for the Navigation block (WordPress 7.0 and later).
+if ( ! function_exists( 'digiflash_menu_overlays' ) ) :
+	/**
+	 * Lists the mobile menu overlays of the parts folder.
+	 *
+	 * @return array<string, string> Titles by template part slug.
+	 */
+	function digiflash_menu_overlays() {
+		return array(
+			'menu-overlay-light'  => __( 'Mobile menu: Light', 'digiflash' ),
+			'menu-overlay-dark'   => __( 'Mobile menu: Dark', 'digiflash' ),
+			'menu-overlay-drawer' => __( 'Mobile menu: Side drawer', 'digiflash' ),
+		);
+	}
+endif;
+
+if ( ! function_exists( 'digiflash_menu_overlays_available' ) ) :
+	/**
+	 * Whether WordPress knows the Navigation Overlay area (7.0 and later).
+	 *
+	 * @return bool
+	 */
+	function digiflash_menu_overlays_available() {
+		return defined( 'WP_TEMPLATE_PART_AREA_NAVIGATION_OVERLAY' );
+	}
+endif;
+
+if ( ! function_exists( 'digiflash_add_menu_overlays' ) ) :
+	/**
+	 * Declares the overlays in the Navigation Overlay area.
+	 *
+	 * @param WP_Theme_JSON_Data $theme_json Theme data.
+	 * @return WP_Theme_JSON_Data
+	 */
+	function digiflash_add_menu_overlays( $theme_json ) {
+		if ( ! digiflash_menu_overlays_available() ) {
+			return $theme_json;
+		}
+
+		$data  = $theme_json->get_data();
+		$parts = isset( $data['templateParts'] ) ? $data['templateParts'] : array();
+
+		// A child theme.json replaces the parent list entry by entry: the parent entries go first.
+		if ( is_child_theme() && file_exists( get_stylesheet_directory() . '/theme.json' ) ) {
+			$parent = wp_json_file_decode( get_template_directory() . '/theme.json', array( 'associative' => true ) );
+			$own    = array_column( $parts, 'name' );
+			$first  = array();
+			foreach ( isset( $parent['templateParts'] ) ? (array) $parent['templateParts'] : array() as $part ) {
+				if ( isset( $part['name'] ) && ! in_array( $part['name'], $own, true ) ) {
+					$part['title'] = isset( $part['title'] ) ? translate_with_gettext_context( $part['title'], 'Template part name', 'digiflash' ) : $part['name']; // phpcs:ignore WordPress.WP.I18n -- Titles of the parent theme.json.
+					$first[]       = $part;
+				}
+			}
+			$parts = array_merge( $first, $parts );
+		}
+
+		$names = array_column( $parts, 'name' );
+		foreach ( digiflash_menu_overlays() as $name => $title ) {
+			if ( ! in_array( $name, $names, true ) ) {
+				$parts[] = array(
+					'name'  => $name,
+					'title' => $title,
+					'area'  => WP_TEMPLATE_PART_AREA_NAVIGATION_OVERLAY,
+				);
+			}
+		}
+
+		return $theme_json->update_with(
+			array(
+				'version'       => WP_Theme_JSON::LATEST_SCHEMA,
+				'templateParts' => $parts,
+			)
+		);
+	}
+endif;
+add_filter( 'wp_theme_json_data_theme', 'digiflash_add_menu_overlays' );
+
+if ( ! function_exists( 'digiflash_hide_menu_overlays' ) ) :
+	/**
+	 * Hides the overlays from the Site Editor before WordPress 7.0, where they cannot be used.
+	 *
+	 * @param WP_Block_Template[] $query_result  Templates found.
+	 * @param array               $query         Query arguments.
+	 * @param string              $template_type Template type.
+	 * @return WP_Block_Template[]
+	 */
+	function digiflash_hide_menu_overlays( $query_result, $query, $template_type ) {
+		if ( 'wp_template_part' !== $template_type || digiflash_menu_overlays_available() ) {
+			return $query_result;
+		}
+
+		$slugs = array_keys( digiflash_menu_overlays() );
+		return array_values(
+			array_filter(
+				$query_result,
+				static function ( $template ) use ( $slugs ) {
+					return ! ( 'theme' === $template->source && in_array( $template->slug, $slugs, true ) );
+				}
+			)
+		);
+	}
+endif;
+add_filter( 'get_block_templates', 'digiflash_hide_menu_overlays', 10, 3 );
+
+if ( ! function_exists( 'digiflash_hide_menu_overlay_file' ) ) :
+	/**
+	 * Hides an overlay asked for by its ID before WordPress 7.0.
+	 *
+	 * @param WP_Block_Template|null $block_template Template found.
+	 * @param string                 $id             Template ID.
+	 * @param string                 $template_type  Template type.
+	 * @return WP_Block_Template|null
+	 */
+	function digiflash_hide_menu_overlay_file( $block_template, $id, $template_type ) {
+		if ( 'wp_template_part' !== $template_type || ! $block_template || digiflash_menu_overlays_available() ) {
+			return $block_template;
+		}
+		return array_key_exists( $block_template->slug, digiflash_menu_overlays() ) ? null : $block_template;
+	}
+endif;
+add_filter( 'get_block_file_template', 'digiflash_hide_menu_overlay_file', 10, 3 );
+
+if ( ! function_exists( 'digiflash_menu_overlay_ref' ) ) :
+	/**
+	 * Keeps the menu of the navigation being rendered with a theme overlay.
+	 *
+	 * @param int|null $ref Menu ID to keep; null to read it.
+	 * @return int
+	 */
+	function digiflash_menu_overlay_ref( $ref = null ) {
+		static $kept = 0;
+		if ( null !== $ref ) {
+			$kept = (int) $ref;
+		}
+		return $kept;
+	}
+endif;
+
+if ( ! function_exists( 'digiflash_menu_overlay_navigation' ) ) :
+	/**
+	 * Shows the menu of the opening navigation in a theme overlay. The navigation of an overlay
+	 * has no menu of its own, and core would show the most recent menu of the site instead.
+	 *
+	 * @param array $parsed_block Block about to render.
+	 * @return array
+	 */
+	function digiflash_menu_overlay_navigation( $parsed_block ) {
+		if ( ! isset( $parsed_block['blockName'] ) || 'core/navigation' !== $parsed_block['blockName'] ) {
+			return $parsed_block;
+		}
+		$attrs = isset( $parsed_block['attrs'] ) ? (array) $parsed_block['attrs'] : array();
+
+		// Core renders the navigation of an overlay while its opening navigation renders.
+		if ( ! empty( $attrs['_isWithinOverlayTemplatePart'] ) ) {
+			if ( empty( $attrs['ref'] ) && digiflash_menu_overlay_ref() ) {
+				$parsed_block['attrs']['ref'] = digiflash_menu_overlay_ref();
+			}
+			return $parsed_block;
+		}
+
+		$overlay = isset( $attrs['overlay'] ) ? preg_replace( '#^.*//#', '', (string) $attrs['overlay'] ) : '';
+		digiflash_menu_overlay_ref( ! empty( $attrs['ref'] ) && array_key_exists( $overlay, digiflash_menu_overlays() ) ? $attrs['ref'] : 0 );
+		return $parsed_block;
+	}
+endif;
+add_filter( 'render_block_data', 'digiflash_menu_overlay_navigation' );

@@ -280,6 +280,44 @@ button {
     }
 }
 
+/* Submenus inside a navigation overlay fall back on the block gap, which the theme leaves empty. */
+
+.wp-block-navigation__overlay-container .has-child.open-always,
+.digiflash-menu-overlay .has-child.open-always {
+    --wp--style--block-gap: 0.5rem;
+}
+
+/* Mobile menus of the theme: first level children read as a quieter group under their parent. */
+
+.digiflash-menu-overlay .wp-block-navigation .has-child.open-always {
+    margin-bottom: 0.5rem;
+}
+
+.digiflash-menu-overlay .wp-block-navigation__container > .has-child.open-always > .wp-block-navigation__submenu-container {
+    padding-left: 0;
+    font-size: 0.5em;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: color-mix(in srgb, currentColor 72%, transparent);
+}
+
+/* On the dark menu the accent is too dim for links: hover, focus and the current page underline instead. */
+
+.digiflash-menu-overlay.has-dark-background-color .wp-block-navigation a:hover,
+.digiflash-menu-overlay.has-dark-background-color .wp-block-navigation a:focus,
+.digiflash-menu-overlay.has-dark-background-color .wp-block-navigation .current-menu-item > a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+/* The drawer dims the page with the dark color of the palette. */
+
+.digiflash-menu-drawer:not(.has-background) {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-color: color-mix(in srgb, var(--wp--preset--color--dark) 72%, transparent);
+}
+
 .wp-block-template-part.footer {
     border-top: 1px solid var(--wp--preset--color--neutral);
     background-color: #fff;

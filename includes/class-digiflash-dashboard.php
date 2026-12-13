@@ -43,10 +43,24 @@ class DigiFlash_Dashboard {
 	);
 
 	/**
+	 * Hides the DigiFlash Pro box of the dashboard for this user, for good.
+	 */
+	public function hide_upgrade() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die( esc_html__( 'You are not allowed to change these settings.', 'digiflash' ), '', array( 'response' => 403 ) );
+		}
+		check_admin_referer( 'digiflash_hide_upgrade' );
+		update_user_meta( get_current_user_id(), 'digiflash_hide_upgrade', 1 );
+		wp_safe_redirect( wp_get_referer() ? wp_get_referer() : admin_url( 'themes.php?page=digiflash' ) );
+		exit;
+	}
+
+	/**
 	 * Constructor.
 	 */
 	public function __construct() {
 		add_action( 'admin_menu', array( $this, 'add_admin_menu' ) );
+		add_action( 'admin_post_digiflash_hide_upgrade', array( $this, 'hide_upgrade' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_admin_assets' ) );
 		add_filter( 'admin_footer_text', array( $this, 'footer_text' ), 99 );
 		add_filter( 'update_footer', array( $this, 'update_footer' ), 99 );

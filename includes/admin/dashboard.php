@@ -90,12 +90,14 @@ $config    = $dashboard->get_plugins();
 			<p class="digiflash-list-message" data-plugin-message role="status" hidden></p>
 		</section>
 
-		<?php if ( ! $dashboard->is_digiflash_pro_active() && apply_filters( 'digiflash_promo', true ) ) : ?>
-			<section class="digiflash-sheet-section">
-				<h2><?php esc_html_e( 'DigiFlash Pro', 'digiflash' ); ?></h2>
-				<p class="description"><?php esc_html_e( 'More patterns, an AI writer in the post editor and code snippets you can place on any page. It comes with the DigiBundle.', 'digiflash' ); ?></p>
-				<p class="digiflash-pro-line"><a href="https://digihold.me/pricing/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See what the DigiBundle includes', 'digiflash' ); ?></a></p>
-			</section>
+		<?php if ( ! $dashboard->is_digiflash_pro_active() && apply_filters( 'digiflash_promo', true ) && ! get_user_meta( get_current_user_id(), 'digiflash_hide_upgrade', true ) ) : ?>
+			<aside class="digiflash-upgrade" aria-label="<?php esc_attr_e( 'DigiFlash Pro', 'digiflash' ); ?>">
+				<p class="digiflash-upgrade-title"><?php esc_html_e( 'DigiFlash Pro', 'digiflash' ); ?></p>
+				<p><?php esc_html_e( 'For sites that want more patterns and an AI writer in the editor.', 'digiflash' ); ?></p>
+				<p class="digiflash-upgrade-price"><?php esc_html_e( 'In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days.', 'digiflash' ); ?></p>
+				<a class="digiflash-button" href="https://digihold.me/pricing/?utm_source=digiflash&amp;utm_medium=dashboard" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See DigiBundle', 'digiflash' ); ?></a>
+				<a class="digiflash-upgrade-hide" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=digiflash_hide_upgrade' ), 'digiflash_hide_upgrade' ) ); ?>"><?php esc_html_e( 'Hide this box', 'digiflash' ); ?></a>
+			</aside>
 		<?php endif; ?>
 
 		<section class="digiflash-sheet-section">

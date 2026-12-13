@@ -12,6 +12,8 @@
     --da-ground: #f8f9fa;
     --da-panel: #fff;
     --da-field-line: #cfd4da;
+    --da-accent-soft: #fdf2f0;
+    --da-accent-line: #f2c1ba;
     --da-accent: #d63f2f;
     --da-accent-hover: #c0392b;
     --da-on-accent: #fff;
@@ -259,15 +261,42 @@
     font-size: 13px;
 }
 
-.digiflash-pro-line {
-    margin: 10px 0 0;
-    font-size: 13.5px;
+.digiflash-upgrade {
+    max-width: 560px;
+    margin: 28px 0;
+    padding: 18px 16px 16px;
+    border: 1px solid var(--da-accent-line);
+    border-radius: var(--da-radius-panel);
+    background: var(--da-accent-soft);
 }
 
-.digiflash-pro-line a {
-        color: var(--da-ink);
-        font-weight: 600;
+.digiflash-upgrade p {
+        margin: 0 0 10px;
+        color: var(--da-text);
+        font-size: 12.5px;
+        line-height: 1.5;
     }
+
+.digiflash-admin-wrap .digiflash-upgrade .digiflash-upgrade-title {
+    margin-bottom: 2px;
+    color: var(--da-ink);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.digiflash-admin-wrap .digiflash-upgrade .digiflash-upgrade-price {
+    color: var(--da-muted);
+    font-size: 12px;
+}
+
+.digiflash-admin-wrap .digiflash-upgrade-hide {
+    display: inline-block;
+    margin: 10px 0 0 16px;
+    color: var(--da-muted);
+    font-size: 12px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
 
 /* Settings of a screen: sections, then rows with the name on the left and the control on the right. */
 

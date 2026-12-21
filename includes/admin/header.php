@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 	</nav>
 	<div class="digiflash-header-help">
 		<a href="https://digihold.me/docs/digiflash/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Documentation', 'digiflash' ); ?></a>
-		<a href="https://digihold.me/contact/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'digiflash' ); ?></a>
+		<a href="<?php echo esc_url( digiflash_support_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'digiflash' ); ?></a>
 	</div>
 </header>
 <hr class="wp-header-end" />

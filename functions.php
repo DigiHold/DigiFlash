@@ -434,3 +434,16 @@ if ( ! function_exists( 'digiflash_menu_overlay_navigation' ) ) :
 	}
 endif;
 add_filter( 'render_block_data', 'digiflash_menu_overlay_navigation' );
+
+/**
+ * Where Support leads: the WordPress.org forum, or the support space of the digihold.me account while a licence
+ * covers DigiFlash Pro on this site.
+ *
+ * @return string
+ */
+function digiflash_support_url() {
+	if ( function_exists( 'digihold_license' ) && did_action( 'plugins_loaded' ) && digihold_license()->can_update( 'digiflash-pro' ) ) {
+		return 'https://digihold.me/my-account/?section=support';
+	}
+	return 'https://wordpress.org/support/theme/digiflash/';
+}

@@ -115,7 +115,7 @@ $config    = $dashboard->get_plugins();
 						<h3><?php esc_html_e( 'Support', 'digiflash' ); ?></h3>
 						<p><?php esc_html_e( 'Write to us when something does not work as you expect.', 'digiflash' ); ?></p>
 					</div>
-					<a class="digiflash-button-secondary" href="https://digihold.me/contact/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Contact us', 'digiflash' ); ?></a>
+					<a class="digiflash-button-secondary" href="<?php echo esc_url( digiflash_support_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Get support', 'digiflash' ); ?></a>
 				</li>
 				<li>
 					<div>

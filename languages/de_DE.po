@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFlash 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
-"POT-Creation-Date: 2026-12-25T14:03:26+00:00\n"
-"PO-Revision-Date: 2026-12-25T14:40:54+00:00\n"
+"POT-Creation-Date: 2026-12-25T16:18:25+00:00\n"
+"PO-Revision-Date: 2026-12-25T16:38:36+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: de_DE\n"
 "Language: de_DE\n"
@@ -15,7 +15,7 @@ msgstr ""
 "X-Domain: digiflash\n"
 
 #. Theme Name of the theme
-#: style.css functions.php:233 includes/class-digiflash-dashboard.php:90 includes/class-digiflash-dashboard.php:91
+#: style.css functions.php:232 includes/class-digiflash-dashboard.php:90 includes/class-digiflash-dashboard.php:91
 msgid "DigiFlash"
 msgstr "DigiFlash"
 
@@ -39,95 +39,95 @@ msgstr "DigiHold"
 msgid "https://digihold.me"
 msgstr "https://digihold.me"
 
-#: functions.php:64
+#: functions.php:63
 msgid "Upgrade"
 msgstr "Upgrade durchführen"
 
-#: functions.php:152
+#: functions.php:151
 msgid "Hero"
 msgstr "Hero"
 
-#: functions.php:153
+#: functions.php:152
 msgid "Eye-catching hero sections to make a great first impression"
 msgstr "Auffällige Hero-Abschnitte für einen großartigen ersten Eindruck"
 
-#: functions.php:161 patterns/cta-2.php:120
+#: functions.php:160 patterns/cta-2.php:120
 msgid "Features"
 msgstr "Funktionen"
 
-#: functions.php:162
+#: functions.php:161
 msgid "Showcase your product or service features effectively"
 msgstr "Präsentiere die Funktionen deines Produkts oder deiner Dienstleistung wirkungsvoll"
 
-#: functions.php:170
+#: functions.php:169
 msgid "About"
 msgstr "Über uns"
 
-#: functions.php:171
+#: functions.php:170
 msgid "Tell your story and connect with your audience"
 msgstr "Erzähle deine Geschichte und erreiche dein Publikum"
 
-#: functions.php:179 patterns/footer.php:91
+#: functions.php:178 patterns/footer.php:91
 msgid "Contact"
 msgstr "Kontakt"
 
-#: functions.php:180
+#: functions.php:179
 msgid "Help visitors get in touch with you easily"
 msgstr "Hilf Besuchern, ganz einfach mit dir in Kontakt zu treten"
 
-#: functions.php:188
+#: functions.php:187
 msgid "Call to Action"
 msgstr "Call-to-Action"
 
-#: functions.php:189
+#: functions.php:188
 msgid "Drive conversions with compelling call-to-action sections"
 msgstr "Steigere Conversions mit überzeugenden Call-to-Action-Abschnitten"
 
-#: functions.php:197
+#: functions.php:196
 msgid "Services"
 msgstr "Leistungen"
 
-#: functions.php:198
+#: functions.php:197
 msgid "Present your services in an organized and attractive way"
 msgstr "Stelle deine Leistungen übersichtlich und ansprechend vor"
 
-#: functions.php:206 patterns/testimonials-1.php:22
+#: functions.php:205 patterns/testimonials-1.php:22
 msgid "Testimonials"
 msgstr "Referenzen"
 
-#: functions.php:207
+#: functions.php:206
 msgid "Build trust with customer reviews and testimonials"
 msgstr "Schaffe Vertrauen mit Rezensionen und Referenzen von Kunden"
 
-#: functions.php:215
+#: functions.php:214
 msgid "Pricing"
 msgstr "Preise"
 
-#: functions.php:216
+#: functions.php:215
 msgid "Display pricing plans and subscription options effectively"
 msgstr "Zeige Tarife und Abonnement-Optionen wirkungsvoll an"
 
-#: functions.php:224
+#: functions.php:223
 msgid "FAQ"
 msgstr "FAQ"
 
-#: functions.php:225
+#: functions.php:224
 msgid "Answer common questions with organized FAQ sections"
 msgstr "Beantworte häufige Fragen mit übersichtlichen FAQ-Abschnitten"
 
-#: functions.php:234
+#: functions.php:233
 msgid "Complete page layouts and advanced patterns"
 msgstr "Komplette Seitenlayouts und erweiterte Vorlagen"
 
-#: functions.php:283
+#: functions.php:282
 msgid "Mobile menu: Light"
 msgstr "Mobiles Menü: Hell"
 
-#: functions.php:284
+#: functions.php:283
 msgid "Mobile menu: Dark"
 msgstr "Mobiles Menü: Dunkel"
 
-#: functions.php:285
+#: functions.php:284
 msgid "Mobile menu: Side drawer"
 msgstr "Mobiles Menü: Seitenpanel"
 
@@ -348,28 +348,6 @@ msgstr "Danke, dass du deine Website mit DigiFlash baust. Eine %s auf WordPress.
 #: includes/class-digiflash-dashboard.php:375
 msgid "review"
 msgstr "Rezension"
-
-#. translators: %s: link to the reviews of DigiFlash on WordPress.org
-#: includes/class-digiflash-review-notice.php:106
-#, php-format
-msgid "You have used DigiFlash for at least two weeks. If it helps you, %s helps other people find it."
-msgstr "Du nutzt DigiFlash seit mindestens zwei Wochen. Wenn es dir nützt, hilft %s anderen, es zu finden."
-
-#: includes/class-digiflash-review-notice.php:107
-msgid "a review on WordPress.org"
-msgstr "eine Rezension auf WordPress.org"
-
-#: includes/class-digiflash-review-notice.php:114
-msgid "Write a review"
-msgstr "Rezension schreiben"
-
-#: includes/class-digiflash-review-notice.php:117
-msgid "I already did"
-msgstr "Habe ich schon"
-
-#: includes/class-digiflash-review-notice.php:120
-msgid "Ask me later"
-msgstr "Später erinnern"
 
 #: patterns/about-1.php
 msgctxt "Pattern title"

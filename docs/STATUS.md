@@ -27,6 +27,7 @@ One plan for the four products, kept here; `~/Documents/GitHub/DigiFusion/docs/S
 
 ## Done
 
+- 2026-12-25, for the next release notes: the notice that asked for a review 2 weeks after activation is gone, with its CSS, its script and its build commands. Changelog line: "Removed: The notice that asked for a review on WordPress.org.". The link to the reviews in the footer of the DigiFlash screen stays.
 - 2026-12-07: repositories level with the published versions, test bed, baseline of Theme Check and Plugin Check.
 - 2026-12-07: audit fixes (code snippets, Site Builder, DigiFusion colors and cart, license check), AI keys in Settings > Connectors with models from each provider, new dashboards and Pro screens, two code reviews and their fixes, Theme Check with no REQUIRED, Plugin Check with only the updater (and the remote pattern images of DigiFlash Pro).
 - 2026-12-07: tests passed: 34 checks of code snippets, 10 of AI keys per Pro, the Site Builder (render, purge, one cache row, Author refused), updates from the published 1.0.8/1.0.4 and 1.1.2/1.0.3 in place with data kept, both mixes of old and new versions, PHP 7.4 syntax, screens at 1440 and 390.

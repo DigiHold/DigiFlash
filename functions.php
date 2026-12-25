@@ -13,7 +13,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 // Load admin classes
 if ( is_admin() ) {
-	require_once get_template_directory() . '/includes/class-digiflash-review-notice.php';
 	require_once get_template_directory() . '/includes/class-digiflash-dashboard.php';
 }
 

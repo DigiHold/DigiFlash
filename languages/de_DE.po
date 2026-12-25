@@ -1,0 +1,1825 @@
+# DigiFlash 1.2.0, de_DE
+msgid ""
+msgstr ""
+"Project-Id-Version: DigiFlash 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
+"POT-Creation-Date: 2026-12-25T10:02:46+00:00\n"
+"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"Last-Translator: DigiHold\n"
+"Language-Team: de_DE\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: digiflash\n"
+
+#. Theme Name of the theme
+#: style.css functions.php:233 includes/class-digiflash-dashboard.php:90 includes/class-digiflash-dashboard.php:91
+msgid "DigiFlash"
+msgstr "DigiFlash"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://digihold.me/wordpress-fse-theme/"
+msgstr "https://digihold.me/wordpress-fse-theme/"
+
+#. Description of the theme
+#: style.css
+msgid "DigiFlash is a modern, high-performance WordPress block theme built for speed, flexibility, and full-site editing. Designed for seamless customization, it offers a wide library of pre-designed block patterns and layout options that let you build unique, visually striking websites without code. Whether you’re creating a blog, business site, startup landing page, agency portfolio, or a full-featured online store, DigiFlash adapts to your needs with ease. It includes support for WooCommerce and DigiCommerce, beautiful color palettes, and responsive design out of the box. With optimized performance, clean design, and full compatibility with WordPress’s latest block editor features, DigiFlash empowers you to create fast, elegant, and scalable websites in minutes."
+msgstr "DigiFlash ist ein modernes, leistungsstarkes Block-Theme für WordPress, entwickelt für Geschwindigkeit, Flexibilität und die vollständige Website-Bearbeitung. Es ist auf nahtlose Anpassung ausgelegt und bietet eine große Bibliothek vorgefertigter Block-Vorlagen und Layoutoptionen, mit denen du einzigartige, optisch beeindruckende Websites ohne Code baust. Ob Blog, Unternehmenswebsite, Landingpage für ein Start-up, Portfolio einer Agentur oder voll ausgestatteter Onlineshop, DigiFlash passt sich mühelos an deine Anforderungen an. Es unterstützt WooCommerce und DigiCommerce und bringt von Haus aus schöne Farbpaletten und responsives Design mit. Dank optimierter Performance, klarem Design und voller Kompatibilität mit den neuesten Funktionen des Blockeditors von WordPress erstellst du mit DigiFlash in wenigen Minuten schnelle, elegante und skalierbare Websites."
+
+#. Author of the theme
+#: style.css
+msgid "DigiHold"
+msgstr "DigiHold"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://digihold.me"
+msgstr "https://digihold.me"
+
+#: functions.php:64
+msgid "Upgrade"
+msgstr "Upgrade durchführen"
+
+#: functions.php:152
+msgid "Hero"
+msgstr "Hero"
+
+#: functions.php:153
+msgid "Eye-catching hero sections to make a great first impression"
+msgstr "Auffällige Hero-Abschnitte für einen großartigen ersten Eindruck"
+
+#: functions.php:161 patterns/cta-2.php:120
+msgid "Features"
+msgstr "Funktionen"
+
+#: functions.php:162
+msgid "Showcase your product or service features effectively"
+msgstr "Präsentiere die Funktionen deines Produkts oder deiner Dienstleistung wirkungsvoll"
+
+#: functions.php:170
+msgid "About"
+msgstr "Über uns"
+
+#: functions.php:171
+msgid "Tell your story and connect with your audience"
+msgstr "Erzähle deine Geschichte und erreiche dein Publikum"
+
+#: functions.php:179 patterns/footer.php:91
+msgid "Contact"
+msgstr "Kontakt"
+
+#: functions.php:180
+msgid "Help visitors get in touch with you easily"
+msgstr "Hilf Besuchern, ganz einfach mit dir in Kontakt zu treten"
+
+#: functions.php:188
+msgid "Call to Action"
+msgstr "Call-to-Action"
+
+#: functions.php:189
+msgid "Drive conversions with compelling call-to-action sections"
+msgstr "Steigere Conversions mit überzeugenden Call-to-Action-Abschnitten"
+
+#: functions.php:197
+msgid "Services"
+msgstr "Leistungen"
+
+#: functions.php:198
+msgid "Present your services in an organized and attractive way"
+msgstr "Stelle deine Leistungen übersichtlich und ansprechend vor"
+
+#: functions.php:206 patterns/testimonials-1.php:22
+msgid "Testimonials"
+msgstr "Referenzen"
+
+#: functions.php:207
+msgid "Build trust with customer reviews and testimonials"
+msgstr "Schaffe Vertrauen mit Rezensionen und Referenzen von Kunden"
+
+#: functions.php:215
+msgid "Pricing"
+msgstr "Preise"
+
+#: functions.php:216
+msgid "Display pricing plans and subscription options effectively"
+msgstr "Zeige Tarife und Abonnement-Optionen wirkungsvoll an"
+
+#: functions.php:224
+msgid "FAQ"
+msgstr "FAQ"
+
+#: functions.php:225
+msgid "Answer common questions with organized FAQ sections"
+msgstr "Beantworte häufige Fragen mit übersichtlichen FAQ-Abschnitten"
+
+#: functions.php:234
+msgid "Complete page layouts and advanced patterns"
+msgstr "Komplette Seitenlayouts und erweiterte Vorlagen"
+
+#: functions.php:283
+msgid "Mobile menu: Light"
+msgstr "Mobiles Menü: Hell"
+
+#: functions.php:284
+msgid "Mobile menu: Dark"
+msgstr "Mobiles Menü: Dunkel"
+
+#: functions.php:285
+msgid "Mobile menu: Side drawer"
+msgstr "Mobiles Menü: Seitenpanel"
+
+#: includes/admin/dashboard.php:15
+msgid "Styles"
+msgstr "Stile"
+
+#: includes/admin/dashboard.php:16
+msgid "Pick the colors, fonts and spacing that every page of the site uses."
+msgstr "Wähle die Farben, Schriften und Abstände aus, die jede Seite der Website verwendet."
+
+#: includes/admin/dashboard.php:20
+msgid "Header"
+msgstr "Header"
+
+#: includes/admin/dashboard.php:21
+msgid "Change the logo, the menu and the layout at the top of every page."
+msgstr "Ändere das Logo, das Menü und das Layout oben auf jeder Seite."
+
+#: includes/admin/dashboard.php:25
+msgid "Footer"
+msgstr "Footer"
+
+#: includes/admin/dashboard.php:26
+msgid "Change the links and the text at the bottom of every page."
+msgstr "Ändere die Links und den Text unten auf jeder Seite."
+
+#: includes/admin/dashboard.php:30
+msgid "Templates"
+msgstr "Templates"
+
+#: includes/admin/dashboard.php:31
+msgid "Change how posts, pages, archives and search results are laid out."
+msgstr "Ändere das Layout von Beiträgen, Seiten, Archiven und Suchergebnissen."
+
+#: includes/admin/dashboard.php:36
+msgid "Describe your site and its agent builds the pages with blocks you can change by hand."
+msgstr "Beschreibe deine Website, und der Agent baut die Seiten aus Blöcken, die du von Hand ändern kannst."
+
+#: includes/admin/dashboard.php:37
+msgid "Sell digital products, services and courses from your own WordPress site."
+msgstr "Verkaufe digitale Produkte, Dienstleistungen und Kurse über deine eigene WordPress-Website."
+
+#: includes/admin/dashboard.php:40 includes/class-digiflash-dashboard.php:139
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/admin/dashboard.php:41
+msgid "Installed, not active"
+msgstr "Installiert, nicht aktiv"
+
+#: includes/admin/dashboard.php:42
+msgid "Not installed"
+msgstr "Nicht installiert"
+
+#: includes/admin/dashboard.php:49
+msgid "Shape your site"
+msgstr "Gestalte deine Website"
+
+#: includes/admin/dashboard.php:50
+msgid "DigiFlash is a block theme, so every change happens in the Site Editor and shows as you make it."
+msgstr "DigiFlash ist ein Block-Theme: Jede Änderung nimmst du im Website-Editor vor und siehst sie sofort."
+
+#: includes/admin/dashboard.php:58
+msgid "Open"
+msgstr "Öffnen"
+
+#: includes/admin/dashboard.php:65
+msgid "Plugins made for DigiFlash"
+msgstr "Plugins für DigiFlash"
+
+#: includes/admin/dashboard.php:66
+msgid "Both are free on WordPress.org and take the colors and fonts of the theme."
+msgstr "Beide sind auf WordPress.org kostenlos und übernehmen die Farben und Schriften des Themes."
+
+#: includes/admin/dashboard.php:80
+msgid "Install"
+msgstr "Installieren"
+
+#: includes/admin/dashboard.php:82
+msgid "Activate"
+msgstr "Aktivieren"
+
+#: includes/admin/dashboard.php:84
+msgid "Learn more"
+msgstr "Mehr erfahren"
+
+#: includes/admin/dashboard.php:94 includes/admin/dashboard.php:95
+msgid "DigiFlash Pro"
+msgstr "DigiFlash Pro"
+
+#: includes/admin/dashboard.php:96
+msgid "For sites that want more patterns and an AI writer in the editor."
+msgstr "Für Websites, die mehr Vorlagen und einen KI-Texter im Editor brauchen."
+
+#: includes/admin/dashboard.php:97
+msgid "In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days."
+msgstr "Im DigiBundle mit 8 weiteren Pro-Produkten, ab 129 $ pro Jahr, mit voller Erstattung innerhalb von 30 Tagen."
+
+#: includes/admin/dashboard.php:98
+msgid "See DigiBundle"
+msgstr "DigiBundle ansehen"
+
+#: includes/admin/dashboard.php:99
+msgid "Hide this box"
+msgstr "Diese Box ausblenden"
+
+#: includes/admin/dashboard.php:104
+msgid "Help"
+msgstr "Hilfe"
+
+#: includes/admin/dashboard.php:108 includes/admin/header.php:22
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: includes/admin/dashboard.php:109
+msgid "Guides for every screen of the theme, from the first setup to the templates."
+msgstr "Anleitungen zu jeder Ansicht des Themes, von der ersten Einrichtung bis zu den Templates."
+
+#: includes/admin/dashboard.php:111
+msgid "Read the guides"
+msgstr "Anleitungen lesen"
+
+#: includes/admin/dashboard.php:115 includes/admin/header.php:23 patterns/cta-2.php:104
+msgid "Support"
+msgstr "Support"
+
+#: includes/admin/dashboard.php:116
+msgid "Write to us when something does not work as you expect."
+msgstr "Schreibe uns, wenn etwas nicht wie erwartet funktioniert."
+
+#: includes/admin/dashboard.php:118
+msgid "Get support"
+msgstr "Support erhalten"
+
+#: includes/admin/dashboard.php:122
+msgid "Community"
+msgstr "Community"
+
+#: includes/admin/dashboard.php:123
+msgid "Ask other people who build with DigiHold themes and plugins on Facebook."
+msgstr "Frag auf Facebook andere, die mit den Themes und Plugins von DigiHold bauen."
+
+#: includes/admin/dashboard.php:125
+msgid "Join the group"
+msgstr "Gruppe beitreten"
+
+#: includes/admin/header.php:16
+msgid "DigiFlash screens"
+msgstr "DigiFlash-Ansichten"
+
+#: includes/class-digiflash-dashboard.php:50
+msgid "You are not allowed to change these settings."
+msgstr "Du darfst diese Einstellungen nicht ändern."
+
+#: includes/class-digiflash-dashboard.php:101 includes/class-digiflash-dashboard.php:102
+msgid "Get DigiFlash Pro"
+msgstr "DigiFlash Pro holen"
+
+#: includes/class-digiflash-dashboard.php:137
+msgid "Installing"
+msgstr "Wird installiert"
+
+#: includes/class-digiflash-dashboard.php:138
+msgid "Activating"
+msgstr "Wird aktiviert"
+
+#: includes/class-digiflash-dashboard.php:140
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Es ist ein Fehler aufgetreten. Lade die Seite neu und versuche es erneut."
+
+#: includes/class-digiflash-dashboard.php:141
+msgid "You have changes to save"
+msgstr "Du hast ungespeicherte Änderungen"
+
+#: includes/class-digiflash-dashboard.php:153
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/class-digiflash-dashboard.php:157
+msgid "Write with AI"
+msgstr "Mit KI schreiben"
+
+#: includes/class-digiflash-dashboard.php:158
+msgid "Code Editor"
+msgstr "Code-Editor"
+
+#: includes/class-digiflash-dashboard.php:159
+msgid "License"
+msgstr "Lizenz"
+
+#: includes/class-digiflash-dashboard.php:249
+msgid "The page has expired. Reload it and try again."
+msgstr "Die Seite ist abgelaufen. Lade sie neu und versuche es erneut."
+
+#: includes/class-digiflash-dashboard.php:252
+msgid "You are not allowed to do this."
+msgstr "Du bist dazu nicht berechtigt."
+
+#: includes/class-digiflash-dashboard.php:256
+msgid "This plugin is not one the dashboard recommends."
+msgstr "Dieses Plugin gehört nicht zu den Empfehlungen des Dashboards."
+
+#: includes/class-digiflash-dashboard.php:284
+msgid "The plugin could not be installed."
+msgstr "Das Plugin konnte nicht installiert werden."
+
+#: includes/class-digiflash-dashboard.php:339
+msgid "Update DigiFlash Pro to 1.1.0 or newer in Plugins to get this screen in the new layout of DigiFlash."
+msgstr "Aktualisiere DigiFlash Pro unter „Plugins“ auf Version 1.1.0 oder neuer, um diese Ansicht im neuen Layout von DigiFlash zu erhalten."
+
+#. translators: %s: link to the reviews of DigiFlash on WordPress.org
+#: includes/class-digiflash-dashboard.php:374
+#, php-format
+msgid "Thank you for building with DigiFlash. A %s on WordPress.org helps other people find it."
+msgstr "Danke, dass du deine Website mit DigiFlash baust. Eine %s auf WordPress.org hilft anderen, das Theme zu finden."
+
+#: includes/class-digiflash-dashboard.php:375
+msgid "review"
+msgstr "Rezension"
+
+#. translators: %s: link to the reviews of DigiFlash on WordPress.org
+#: includes/class-digiflash-review-notice.php:106
+#, php-format
+msgid "You have used DigiFlash for at least two weeks. If it helps you, %s helps other people find it."
+msgstr "Du nutzt DigiFlash seit mindestens zwei Wochen. Wenn es dir hilft, hilft %s anderen, es zu finden."
+
+#: includes/class-digiflash-review-notice.php:107
+msgid "a review on WordPress.org"
+msgstr "eine Rezension auf WordPress.org"
+
+#: includes/class-digiflash-review-notice.php:114
+msgid "Write a review"
+msgstr "Rezension schreiben"
+
+#: includes/class-digiflash-review-notice.php:117
+msgid "I already did"
+msgstr "Habe ich schon"
+
+#: includes/class-digiflash-review-notice.php:120
+msgid "Ask me later"
+msgstr "Später erinnern"
+
+#: patterns/about-1.php
+msgctxt "Pattern title"
+msgid "Meet Our Team"
+msgstr "Lerne unser Team kennen"
+
+#: patterns/about-1.php
+msgctxt "Pattern description"
+msgid "A professional team showcase section featuring team members with photos, roles, and social links"
+msgstr "Ein professioneller Team-Abschnitt, der die Teammitglieder mit Fotos, Rollen und Social-Media-Links vorstellt"
+
+#: patterns/about-1.php:22
+msgid "Our Team"
+msgstr "Unser Team"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/about-1.php:32
+#, php-format
+msgid "Meet the People Behind %1$sDigiFlash%2$s"
+msgstr "Lerne die Menschen hinter %1$sDigiFlash%2$s kennen"
+
+#: patterns/about-1.php:37
+msgid "Our passionate team of designers, developers, and digital strategists work together to create exceptional web experiences."
+msgstr "Unser leidenschaftliches Team aus Designern, Entwicklern und Digitalstrategen arbeitet zusammen, um außergewöhnliche Web-Erlebnisse zu schaffen."
+
+#: patterns/about-1.php:49 patterns/about-1.php:55 patterns/testimonials-1.php:71 patterns/testimonials-1.php:77
+msgid "Sarah Johnson"
+msgstr "Sarah Johnson"
+
+#: patterns/about-1.php:59 patterns/testimonials-1.php:129
+msgid "Creative Director"
+msgstr "Kreativdirektion"
+
+#: patterns/about-1.php:63
+msgid "Sarah brings 8+ years of design expertise to every project, ensuring beautiful and functional user experiences."
+msgstr "Sarah bringt in jedes Projekt mehr als 8 Jahre Designerfahrung ein und sorgt für schöne und funktionale Benutzererlebnisse."
+
+#: patterns/about-1.php:85 patterns/about-1.php:91
+msgid "Marcus Chen"
+msgstr "Marcus Chen"
+
+#: patterns/about-1.php:95
+msgid "Lead Developer"
+msgstr "Leitender Entwickler"
+
+#: patterns/about-1.php:99
+msgid "Marcus specializes in performance optimization and clean code architecture, making DigiFlash lightning fast."
+msgstr "Marcus ist auf Performance-Optimierung und saubere Code-Architektur spezialisiert und macht DigiFlash blitzschnell."
+
+#: patterns/about-1.php:121 patterns/about-1.php:127 patterns/testimonials-1.php:167 patterns/testimonials-1.php:173
+msgid "Emma Rodriguez"
+msgstr "Emma Rodriguez"
+
+#: patterns/about-1.php:131
+msgid "UX Strategist"
+msgstr "UX-Strategin"
+
+#: patterns/about-1.php:135
+msgid "Emma focuses on user research and creating intuitive experiences that drive engagement and conversions."
+msgstr "Emma konzentriert sich auf Nutzerforschung und gestaltet intuitive Erlebnisse, die Interaktion und Conversions fördern."
+
+#: patterns/about-1.php:159
+msgid "Want to Join Our Team?"
+msgstr "Möchtest du Teil unseres Teams werden?"
+
+#: patterns/about-1.php:163
+msgid "We're always looking for talented individuals who share our passion for creating exceptional digital experiences."
+msgstr "Wir suchen immer nach talentierten Menschen, die mit derselben Leidenschaft wie wir außergewöhnliche digitale Erlebnisse schaffen."
+
+#: patterns/about-1.php:170
+msgid "View Open Positions"
+msgstr "Offene Stellen ansehen"
+
+#: patterns/about-2.php
+msgctxt "Pattern title"
+msgid "Image & Story About"
+msgstr "„Über uns“ mit Bild und Geschichte"
+
+#: patterns/about-2.php
+msgctxt "Pattern description"
+msgid "A modern image-driven about section with company story and accomplishments"
+msgstr "Ein moderner, bildbetonter „Über uns“-Abschnitt mit der Geschichte und den Erfolgen des Unternehmens"
+
+#: patterns/about-2.php:28 patterns/about-2.php:122 patterns/footer.php:45
+msgid "About Us"
+msgstr "Über uns"
+
+#: patterns/about-2.php:36
+msgid "Building Digital Excellence"
+msgstr "Wir schaffen digitale Exzellenz"
+
+#: patterns/about-2.php:40
+msgid "We're a passionate team of designers and developers creating stunning digital experiences that help businesses grow and succeed in the modern world."
+msgstr "Wir sind ein leidenschaftliches Team aus Designern und Entwicklern und schaffen beeindruckende digitale Erlebnisse, mit denen Unternehmen in der modernen Welt wachsen und erfolgreich sind."
+
+#: patterns/about-2.php:47 patterns/hero-2.php:39 patterns/pricing-1.php:112 patterns/pricing-1.php:202 patterns/pricing-2.php:74 patterns/pricing-2.php:176
+msgid "Get Started"
+msgstr "Jetzt starten"
+
+#: patterns/about-2.php:53
+msgid "Free Trial"
+msgstr "Kostenlos testen"
+
+#: patterns/about-2.php:70
+msgid "500+"
+msgstr "500+"
+
+#: patterns/about-2.php:74
+msgid "Projects Done"
+msgstr "Abgeschlossene Projekte"
+
+#: patterns/about-2.php:86
+msgid "98%"
+msgstr "98 %"
+
+#: patterns/about-2.php:90 patterns/cta-2.php:84
+msgid "Satisfaction"
+msgstr "Zufriedenheit"
+
+#: patterns/about-2.php:102
+msgid "15+"
+msgstr "15+"
+
+#: patterns/about-2.php:106
+msgid "Years Active"
+msgstr "Jahre aktiv"
+
+#: patterns/about-2.php:138
+msgid "Our Work"
+msgstr "Unsere Arbeit"
+
+#: patterns/about-2.php:152
+msgid "Our Values"
+msgstr "Unsere Werte"
+
+#: patterns/about-2.php:160
+msgid "Why Choose DigiFlash?"
+msgstr "Warum DigiFlash?"
+
+#: patterns/about-2.php:164
+msgid "We combine creativity with technical expertise to deliver exceptional results that exceed expectations."
+msgstr "Wir verbinden Kreativität mit technischem Know-how und liefern außergewöhnliche Ergebnisse, die die Erwartungen übertreffen."
+
+#: patterns/about-2.php:174
+msgid "Expert Team"
+msgstr "Expertenteam"
+
+#: patterns/about-2.php:178
+msgid "Fast Delivery"
+msgstr "Schnelle Umsetzung"
+
+#: patterns/about-2.php:182
+msgid "Quality Code"
+msgstr "Hochwertiger Code"
+
+#: patterns/about-2.php:194
+msgid "24/7 Support"
+msgstr "24/7-Support"
+
+#: patterns/about-2.php:198
+msgid "Best Prices"
+msgstr "Beste Preise"
+
+#: patterns/about-2.php:202
+msgid "Proven Results"
+msgstr "Nachweisbare Ergebnisse"
+
+#: patterns/brands-1.php
+msgctxt "Pattern title"
+msgid "Brand Showcase"
+msgstr "Markenpräsentation"
+
+#: patterns/brands-1.php
+msgctxt "Pattern description"
+msgid "A showcase of brand logos on a dark background, displayed in a responsive grid layout"
+msgstr "Eine Präsentation von Markenlogos auf dunklem Hintergrund in einem responsiven Rasterlayout"
+
+#: patterns/brands-1.php:16
+msgid "Trusted by Leading Brands"
+msgstr "Führende Marken vertrauen uns"
+
+#: patterns/brands-1.php:28 patterns/brands-1.php:36 patterns/brands-1.php:52 patterns/brands-1.php:60 patterns/brands-1.php:76 patterns/brands-1.php:84
+msgid "Brand Logo"
+msgstr "Markenlogo"
+
+#: patterns/contact-1.php
+msgctxt "Pattern title"
+msgid "Simple Contact Form & Info"
+msgstr "Einfaches Kontaktformular mit Infos"
+
+#: patterns/contact-1.php
+msgctxt "Pattern description"
+msgid "A clean contact section with contact information and call-to-action for reaching out"
+msgstr "Ein klarer Kontaktabschnitt mit Kontaktinformationen und Call-to-Action zur Kontaktaufnahme"
+
+#: patterns/contact-1.php:22
+msgid "Get In Touch"
+msgstr "Kontakt aufnehmen"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/contact-1.php:32
+#, php-format
+msgid "Let's Start a %1$sConversation%2$s"
+msgstr "Lass uns ins %1$sGespräch%2$s kommen"
+
+#: patterns/contact-1.php:37
+msgid "We'd love to hear from you. Send us a message and we'll respond as soon as possible."
+msgstr "Wir freuen uns, von dir zu hören. Schick uns eine Nachricht, und wir antworten so schnell wie möglich."
+
+#: patterns/contact-1.php:49
+msgid "Contact Information"
+msgstr "Kontaktinformationen"
+
+#: patterns/contact-1.php:67
+msgid "Office Address"
+msgstr "Büroadresse"
+
+#: patterns/contact-1.php:71
+msgid "123 Business Street"
+msgstr "Musterstraße 123"
+
+#: patterns/contact-1.php:71
+msgid "Suite 456"
+msgstr "Büro 456"
+
+#: patterns/contact-1.php:71
+msgid "New York, NY 10001"
+msgstr "New York, NY 10001"
+
+#: patterns/contact-1.php:91
+msgid "Phone Number"
+msgstr "Telefonnummer"
+
+#: patterns/contact-1.php:95 patterns/contact-2.php:73
+msgid "+1 (234) 567-8900"
+msgstr "+1 (234) 567-8900"
+
+#: patterns/contact-1.php:115
+msgid "Email Address"
+msgstr "E-Mail-Adresse"
+
+#: patterns/contact-1.php:119 patterns/contact-2.php:49
+msgid "hello@example.com"
+msgstr "hello@example.com"
+
+#: patterns/contact-1.php:139
+msgid "Business Hours"
+msgstr "Öffnungszeiten"
+
+#: patterns/contact-1.php:143
+msgid "Mon - Fri: 9:00 AM - 6:00 PM"
+msgstr "Mo. bis Fr.: 9:00 bis 18:00 Uhr"
+
+#: patterns/contact-1.php:143
+msgid "Sat - Sun: Closed"
+msgstr "Sa. und So.: geschlossen"
+
+#: patterns/contact-1.php:161
+msgid "Send us a Message"
+msgstr "Sende uns eine Nachricht"
+
+#: patterns/contact-1.php:165
+msgid "Fill out the form below and we'll get back to you within 24 hours."
+msgstr "Fülle das folgende Formular aus, und wir melden uns innerhalb von 24 Stunden bei dir."
+
+#: patterns/contact-1.php:171
+msgid "YOUR FORM HERE"
+msgstr "HIER DEIN FORMULAR"
+
+#: patterns/contact-1.php:175
+msgid "* Required fields. We respect your privacy and will never share your information."
+msgstr "* Pflichtfelder. Wir respektieren deine Privatsphäre und geben deine Daten niemals weiter."
+
+#: patterns/contact-2.php
+msgctxt "Pattern title"
+msgid "Contact Information Boxes"
+msgstr "Boxen mit Kontaktinformationen"
+
+#: patterns/contact-2.php
+msgctxt "Pattern description"
+msgid "A clean contact section with three information boxes displaying email, phone, and address details"
+msgstr "Ein klarer Kontaktabschnitt mit drei Informationsboxen für E-Mail-Adresse, Telefon und Anschrift"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/contact-2.php:20
+#, php-format
+msgid "We're Here to %1$sHelp You%2$s"
+msgstr "Wir sind da, um %1$sdir zu helfen%2$s"
+
+#: patterns/contact-2.php:25
+msgid "Have questions or need assistance? Reach out to us and our team will get back to you as soon as possible."
+msgstr "Du hast Fragen oder brauchst Hilfe? Melde dich bei uns, und unser Team antwortet dir so schnell wie möglich."
+
+#: patterns/contact-2.php:45
+msgid "Email Us"
+msgstr "Schreib uns"
+
+#: patterns/contact-2.php:69
+msgid "Call Us"
+msgstr "Ruf uns an"
+
+#: patterns/contact-2.php:93
+msgid "Visit Us"
+msgstr "Besuche uns"
+
+#: patterns/contact-2.php:97
+msgid "123 Business Street, NY 10001"
+msgstr "Musterstraße 123, NY 10001"
+
+#: patterns/cta-1.php
+msgctxt "Pattern title"
+msgid "Simple Centered CTA"
+msgstr "Einfacher zentrierter CTA"
+
+#: patterns/cta-1.php
+msgctxt "Pattern description"
+msgid "A clean and simple centered call-to-action section with bold messaging and prominent button"
+msgstr "Ein klarer, schlichter und zentrierter Call-to-Action-Abschnitt mit deutlicher Botschaft und auffälligem Button"
+
+#: patterns/cta-1.php:16
+msgid "Ready to Transform Your Website?"
+msgstr "Bereit, deine Website zu verwandeln?"
+
+#: patterns/cta-1.php:20
+msgid "Join thousands of users who have already upgraded their digital presence with DigiFlash. Get started today and see the difference."
+msgstr "Schließe dich Tausenden Benutzern an, die ihren digitalen Auftritt bereits mit DigiFlash verbessert haben. Starte noch heute und erlebe den Unterschied."
+
+#: patterns/cta-1.php:27
+msgid "Get Started Free"
+msgstr "Kostenlos loslegen"
+
+#: patterns/cta-1.php:36
+msgid "✓ No credit card required • ✓ 14-day free trial • ✓ Cancel anytime"
+msgstr "✓ Keine Kreditkarte erforderlich • ✓ 14 Tage kostenlos testen • ✓ Jederzeit kündbar"
+
+#: patterns/cta-2.php
+msgctxt "Pattern title"
+msgid "Split Screen CTA"
+msgstr "Zweigeteilter CTA"
+
+#: patterns/cta-2.php
+msgctxt "Pattern description"
+msgid "A modern split-screen call-to-action with dual-tone design and contrasting sections"
+msgstr "Ein moderner zweigeteilter Call-to-Action mit zweifarbigem Design und kontrastierenden Abschnitten"
+
+#: patterns/cta-2.php:22
+msgid "Ready to Get Started?"
+msgstr "Bereit loszulegen?"
+
+#: patterns/cta-2.php:26
+msgid "Join thousands of satisfied customers who have already transformed their digital presence with our platform."
+msgstr "Schließe dich Tausenden zufriedenen Kunden an, die ihren digitalen Auftritt bereits mit unserer Plattform verwandelt haben."
+
+#: patterns/cta-2.php:33
+msgid "Start Free Trial"
+msgstr "Kostenlos testen"
+
+#: patterns/cta-2.php:42
+msgid "✓ No credit card required"
+msgstr "✓ Keine Kreditkarte erforderlich"
+
+#: patterns/cta-2.php:46
+msgid "✓ 14-day trial"
+msgstr "✓ 14 Tage Testphase"
+
+#: patterns/cta-2.php:64
+msgid "10k+"
+msgstr "10.000+"
+
+#: patterns/cta-2.php:68
+msgid "Active Users"
+msgstr "Aktive Benutzer"
+
+#: patterns/cta-2.php:80
+msgid "99%"
+msgstr "99 %"
+
+#: patterns/cta-2.php:100
+msgid "24/7"
+msgstr "24/7"
+
+#: patterns/cta-2.php:116
+msgid "50+"
+msgstr "50+"
+
+#: patterns/faq-1.php
+msgctxt "Pattern title"
+msgid "FAQ Section Style 1"
+msgstr "FAQ-Abschnitt Stil 1"
+
+#: patterns/faq-1.php
+msgctxt "Pattern description"
+msgid "A clean FAQ section with organized questions and answers"
+msgstr "Ein klarer FAQ-Abschnitt mit übersichtlichen Fragen und Antworten"
+
+#: patterns/faq-1.php:18
+msgid "Frequently Asked Questions"
+msgstr "Häufig gestellte Fragen"
+
+#: patterns/faq-1.php:22
+msgid "Find answers to the most common questions about DigiFlash and how it can help transform your website."
+msgstr "Finde Antworten auf die häufigsten Fragen zu DigiFlash und dazu, wie es deine Website verwandeln kann."
+
+#: patterns/faq-1.php:32
+msgid "What is DigiFlash and how does it work?"
+msgstr "Was ist DigiFlash und wie funktioniert es?"
+
+#: patterns/faq-1.php:36
+msgid "DigiFlash is a modern WordPress block theme designed for Full Site Editing. It provides beautiful pre-designed patterns, customizable colors, and responsive layouts that work perfectly with the WordPress block editor. Simply install the theme, customize your colors and typography, and start building with our ready-made block patterns."
+msgstr "DigiFlash ist ein modernes Block-Theme für WordPress, das für die vollständige Website-Bearbeitung entwickelt wurde. Es bietet schöne vorgefertigte Vorlagen, anpassbare Farben und responsive Layouts, die perfekt mit dem Blockeditor von WordPress funktionieren. Installiere einfach das Theme, passe Farben und Typografie an und baue mit unseren fertigen Block-Vorlagen deine Website."
+
+#: patterns/faq-1.php:44
+msgid "Do I need coding skills to use DigiFlash?"
+msgstr "Brauche ich Programmierkenntnisse, um DigiFlash zu nutzen?"
+
+#: patterns/faq-1.php:48
+msgid "Not at all! DigiFlash is built for WordPress's block editor, which means you can create stunning websites using a simple drag-and-drop interface. All customizations can be made through the WordPress Site Editor without writing a single line of code."
+msgstr "Überhaupt nicht! DigiFlash ist für den Blockeditor von WordPress gebaut, du erstellst also beeindruckende Websites mit einer einfachen Drag-and-drop-Oberfläche. Alle Anpassungen nimmst du im Website-Editor von WordPress vor, ohne eine einzige Zeile Code zu schreiben."
+
+#: patterns/faq-1.php:56
+msgid "Is the theme mobile-responsive?"
+msgstr "Ist das Theme für Mobilgeräte optimiert?"
+
+#: patterns/faq-1.php:60
+msgid "Yes, DigiFlash is built with a mobile-first approach and looks fantastic on all devices. The theme automatically adapts to different screen sizes, ensuring your website looks professional on smartphones, tablets, and desktop computers."
+msgstr "Ja, DigiFlash folgt dem Mobile-First-Ansatz und sieht auf allen Geräten fantastisch aus. Das Theme passt sich automatisch an verschiedene Bildschirmgrößen an, sodass deine Website auf Smartphones, Tablets und Desktop-Computern professionell aussieht."
+
+#: patterns/faq-1.php:68
+msgid "Can I customize the colors and fonts?"
+msgstr "Kann ich die Farben und Schriften anpassen?"
+
+#: patterns/faq-1.php:72
+msgid "Absolutely! DigiFlash comes with beautiful color palettes, but you can easily customize colors, fonts, and spacing through the WordPress Site Editor. The theme includes custom color options and supports Google Fonts, giving you complete control over your site's appearance."
+msgstr "Auf jeden Fall! DigiFlash bringt schöne Farbpaletten mit, du kannst aber Farben, Schriften und Abstände ganz einfach im Website-Editor von WordPress anpassen. Das Theme enthält individuelle Farboptionen, unterstützt Google Fonts und gibt dir die volle Kontrolle über das Erscheinungsbild deiner Website."
+
+#: patterns/faq-1.php:80
+msgid "Is DigiFlash compatible with plugins?"
+msgstr "Ist DigiFlash mit Plugins kompatibel?"
+
+#: patterns/faq-1.php:84
+msgid "DigiFlash follows WordPress coding standards and is compatible with popular plugins like Yoast SEO, Contact Form 7, WooCommerce, and most other well-coded plugins. The theme is built with clean, semantic HTML and follows accessibility guidelines to ensure maximum compatibility."
+msgstr "DigiFlash folgt den Coding-Standards von WordPress und ist mit beliebten Plugins wie Yoast SEO, Contact Form 7, WooCommerce und den meisten anderen sauber programmierten Plugins kompatibel. Das Theme basiert auf sauberem, semantischem HTML und hält die Richtlinien zur Barrierefreiheit ein, um maximale Kompatibilität zu gewährleisten."
+
+#: patterns/features-1.php
+msgctxt "Pattern title"
+msgid "Features Grid with Icons"
+msgstr "Funktionsraster mit Icons"
+
+#: patterns/features-1.php
+msgctxt "Pattern description"
+msgid "A clean three-column features grid with icons, perfect for showcasing key benefits or services"
+msgstr "Ein klares dreispaltiges Funktionsraster mit Icons, ideal, um wichtige Vorteile oder Leistungen zu präsentieren"
+
+#: patterns/features-1.php:18
+msgid "Why Choose DigiFlash"
+msgstr "Warum DigiFlash"
+
+#: patterns/features-1.php:22
+msgid "Powerful Features for Modern Websites"
+msgstr "Starke Funktionen für moderne Websites"
+
+#: patterns/features-1.php:26
+msgid "Everything you need to create stunning, professional websites that engage your visitors and grow your business."
+msgstr "Alles, was du brauchst, um beeindruckende, professionelle Websites zu erstellen, die deine Besucher begeistern und dein Geschäft wachsen lassen."
+
+#: patterns/features-1.php:46
+msgid "Lightning Fast"
+msgstr "Blitzschnell"
+
+#: patterns/features-1.php:50
+msgid "Optimized for speed with clean code and minimal resource usage. Your site will load instantly, keeping visitors engaged."
+msgstr "Auf Geschwindigkeit optimiert, mit sauberem Code und minimalem Ressourcenverbrauch. Deine Website lädt sofort und hält das Interesse deiner Besucher wach."
+
+#: patterns/features-1.php:70
+msgid "Full Site Editing"
+msgstr "Vollständige Website-Bearbeitung"
+
+#: patterns/features-1.php:74
+msgid "Complete control over every aspect of your site. Customize headers, footers, and templates with the powerful block editor."
+msgstr "Volle Kontrolle über jeden Bereich deiner Website. Passe Header, Footer und Templates mit dem leistungsstarken Blockeditor an."
+
+#: patterns/features-1.php:94
+msgid "SEO Optimized"
+msgstr "SEO-optimiert"
+
+#: patterns/features-1.php:98
+msgid "Built with search engines in mind. Clean markup, fast loading times, and semantic structure help you rank higher."
+msgstr "Für Suchmaschinen gebaut. Sauberes Markup, kurze Ladezeiten und eine semantische Struktur helfen dir, besser zu ranken."
+
+#: patterns/features-1.php:122
+msgid "Responsive Design"
+msgstr "Responsives Design"
+
+#: patterns/features-1.php:126
+msgid "Perfect on every device. Mobile-first approach ensures your content looks amazing on phones, tablets, and desktops."
+msgstr "Perfekt auf jedem Gerät. Dank Mobile-First-Ansatz sehen deine Inhalte auf Smartphones, Tablets und Desktops großartig aus."
+
+#: patterns/features-1.php:146
+msgid "Easy to Use"
+msgstr "Einfach zu bedienen"
+
+#: patterns/features-1.php:150
+msgid "No coding required. Intuitive drag-and-drop interface makes building professional websites accessible to everyone."
+msgstr "Kein Code nötig. Mit der intuitiven Drag-and-drop-Oberfläche kann jeder professionelle Websites bauen."
+
+#: patterns/features-1.php:170
+msgid "Block Patterns"
+msgstr "Block-Vorlagen"
+
+#: patterns/features-1.php:174
+msgid "Pre-designed page sections ready to use. Mix and match patterns to create unique layouts in minutes, not hours."
+msgstr "Vorgefertigte Seitenabschnitte, direkt einsatzbereit. Kombiniere Vorlagen und erstelle einzigartige Layouts in Minuten statt Stunden."
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Footer"
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "Footer with a description, contact details, links and social icons"
+msgstr "Footer mit Beschreibung, Kontaktdaten, Links und Social Icons"
+
+#: patterns/footer.php:18
+msgid "DigiFlash is a modern WordPress block theme designed for speed and performance. Perfect for any type of website with beautiful design."
+msgstr "DigiFlash ist ein modernes Block-Theme für WordPress, entwickelt für Geschwindigkeit und Performance. Perfekt für jede Art von Website, mit schönem Design."
+
+#: patterns/footer.php:26
+msgid "Contact details"
+msgstr "Kontaktdaten"
+
+#: patterns/footer.php:40
+msgid "Quick Links"
+msgstr "Schnellzugriff"
+
+#: patterns/footer.php:44
+msgid "Home"
+msgstr "Startseite"
+
+#: patterns/footer.php:46
+msgid "Contact Us"
+msgstr "Kontaktiere uns"
+
+#: patterns/footer.php:47 patterns/footer.php:90
+msgid "Terms of Service"
+msgstr "Nutzungsbedingungen"
+
+#: patterns/footer.php:55
+msgid "Follow Us"
+msgstr "Folge uns"
+
+#: patterns/footer.php:72 patterns/hidden-404.php:34 patterns/hidden-no-posts.php:20 patterns/hidden-search.php:10
+msgid "Search"
+msgstr "Suche"
+
+#: patterns/footer.php:72
+msgid "Search the site..."
+msgstr "Website durchsuchen …"
+
+#: patterns/footer.php:85
+msgid "© 2025 DigiFlash. All rights reserved."
+msgstr "© 2025 DigiFlash. Alle Rechte vorbehalten."
+
+#: patterns/footer.php:89
+msgid "Privacy Policy"
+msgstr "Datenschutzerklärung"
+
+#: patterns/hero-1.php
+msgctxt "Pattern title"
+msgid "Classic Centered Hero"
+msgstr "Klassischer zentrierter Hero"
+
+#: patterns/hero-1.php
+msgctxt "Pattern description"
+msgid "A classic centered hero section with large heading and call-to-action button"
+msgstr "Ein klassischer zentrierter Hero-Abschnitt mit großer Überschrift und Call-to-Action-Button"
+
+#: patterns/hero-1.php:16
+msgid "Transform Your Digital Presence"
+msgstr "Verwandle deinen digitalen Auftritt"
+
+#: patterns/hero-1.php:20
+msgid "Create stunning websites with our modern block theme. Perfect for businesses, portfolios, and creative agencies looking to make a lasting impression."
+msgstr "Erstelle beeindruckende Websites mit unserem modernen Block-Theme. Perfekt für Unternehmen, Portfolios und Kreativagenturen, die einen bleibenden Eindruck hinterlassen möchten."
+
+#: patterns/hero-1.php:27
+msgid "Get Started Today"
+msgstr "Noch heute loslegen"
+
+#: patterns/hero-1.php:33
+msgid "View Portfolio"
+msgstr "Portfolio ansehen"
+
+#: patterns/hero-2.php
+msgctxt "Pattern title"
+msgid "Modern Split Hero with Image"
+msgstr "Moderner geteilter Hero mit Bild"
+
+#: patterns/hero-2.php
+msgctxt "Pattern description"
+msgid "A modern split-layout hero section with content on the left and a featured image on the right"
+msgstr "Ein moderner geteilter Hero-Abschnitt mit Inhalt links und einem hervorgehobenen Bild rechts"
+
+#: patterns/hero-2.php:20
+msgid "Welcome to DigiFlash"
+msgstr "Willkommen bei DigiFlash"
+
+#: patterns/hero-2.php:24
+msgid "Unleashing"
+msgstr "Entfalte dein"
+
+#: patterns/hero-2.php:28
+msgid "Creative Potential"
+msgstr "kreatives Potenzial"
+
+#: patterns/hero-2.php:32
+msgid "Create stunning websites with our modern block theme. Speed, flexibility, and seamless customization."
+msgstr "Erstelle beeindruckende Websites mit unserem modernen Block-Theme. Geschwindigkeit, Flexibilität und nahtlose Anpassung."
+
+#: patterns/hero-2.php:45
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: patterns/hero-2.php:58
+msgid "DigiFlash Hero Image"
+msgstr "Hero-Bild von DigiFlash"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Seite nicht gefunden"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "Text, button and search field of the 404 page"
+msgstr "Text, Button und Suchfeld der 404-Seite"
+
+#: patterns/hidden-404.php:12
+msgid "Sorry, the page you are looking for could not be found."
+msgstr "Die gesuchte Seite konnte leider nicht gefunden werden."
+
+#: patterns/hidden-404.php:17
+msgid "The page you were looking for doesn't exist. You may have mistyped the address or the page may have moved."
+msgstr "Die gesuchte Seite existiert nicht. Vielleicht hast du dich bei der Adresse vertippt oder die Seite wurde verschoben."
+
+#: patterns/hidden-404.php:24
+msgid "Back to homepage"
+msgstr "Zurück zur Homepage"
+
+#: patterns/hidden-404.php:34 patterns/hidden-search.php:10
+msgid "Search..."
+msgstr "Suchen …"
+
+#: patterns/hidden-comments-title.php
+msgctxt "Pattern title"
+msgid "Leave a comment title"
+msgstr "Titel „Schreibe einen Kommentar“"
+
+#: patterns/hidden-comments-title.php
+msgctxt "Pattern description"
+msgid "Title above the comment form"
+msgstr "Titel über dem Kommentarformular"
+
+#: patterns/hidden-comments-title.php:11
+msgid "Leave a Comment"
+msgstr "Schreibe einen Kommentar"
+
+#: patterns/hidden-no-posts.php
+msgctxt "Pattern title"
+msgid "No posts found"
+msgstr "Keine Beiträge gefunden"
+
+#: patterns/hidden-no-posts.php
+msgctxt "Pattern description"
+msgid "Message shown when a list of posts is empty"
+msgstr "Meldung, wenn eine Beitragsliste leer ist"
+
+#: patterns/hidden-no-posts.php:13
+msgid "No posts found"
+msgstr "Keine Beiträge gefunden"
+
+#: patterns/hidden-no-posts.php:17
+msgid "It looks like nothing was found. Maybe try a search?"
+msgstr "Anscheinend wurde nichts gefunden. Vielleicht hilft eine Suche?"
+
+#: patterns/hidden-no-posts.php:20
+msgid "Search posts..."
+msgstr "Beiträge durchsuchen …"
+
+#: patterns/hidden-no-related.php
+msgctxt "Pattern title"
+msgid "No related articles"
+msgstr "Keine ähnlichen Artikel"
+
+#: patterns/hidden-no-related.php
+msgctxt "Pattern description"
+msgid "Message shown when a post has no related article"
+msgstr "Meldung, wenn ein Beitrag keinen ähnlichen Artikel hat"
+
+#: patterns/hidden-no-related.php:11
+msgid "No related articles found."
+msgstr "Keine ähnlichen Artikel gefunden."
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern title"
+msgid "No results found"
+msgstr "Keine Ergebnisse gefunden"
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern description"
+msgid "Message shown when a search finds nothing"
+msgstr "Meldung, wenn eine Suche nichts findet"
+
+#: patterns/hidden-no-results.php:13
+msgid "No results found"
+msgstr "Keine Ergebnisse gefunden"
+
+#: patterns/hidden-no-results.php:17
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Zu deinen Suchbegriffen wurde leider nichts gefunden. Bitte versuche es erneut mit anderen Stichwörtern."
+
+#: patterns/hidden-related-title.php
+msgctxt "Pattern title"
+msgid "Related articles title"
+msgstr "Titel für ähnliche Artikel"
+
+#: patterns/hidden-related-title.php
+msgctxt "Pattern description"
+msgid "Title above the related articles of a post"
+msgstr "Titel über den ähnlichen Artikeln eines Beitrags"
+
+#: patterns/hidden-related-title.php:11
+msgid "Related Articles"
+msgstr "Ähnliche Artikel"
+
+#: patterns/hidden-search.php
+msgctxt "Pattern title"
+msgid "Search field"
+msgstr "Suchfeld"
+
+#: patterns/hidden-search.php
+msgctxt "Pattern description"
+msgid "Search field of the search results page"
+msgstr "Suchfeld der Suchergebnisseite"
+
+#: patterns/pricing-1.php
+msgctxt "Pattern title"
+msgid "Simple Pricing Plans"
+msgstr "Einfache Tarife"
+
+#: patterns/pricing-1.php
+msgctxt "Pattern description"
+msgid "A clean three-column pricing table with simple design and clear call-to-action buttons"
+msgstr "Eine klare dreispaltige Preistabelle mit schlichtem Design und deutlichen Call-to-Action-Buttons"
+
+#: patterns/pricing-1.php:22
+msgid "Pricing Plans"
+msgstr "Tarife"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/pricing-1.php:32
+#, php-format
+msgid "Choose Your %1$sPerfect Plan%2$s"
+msgstr "Wähle deinen %1$sidealen Tarif%2$s"
+
+#: patterns/pricing-1.php:37
+msgid "Simple, transparent pricing that grows with you. Choose the plan that best fits your needs and start building today."
+msgstr "Einfache, transparente Preise, die mit dir wachsen. Wähle den Tarif aus, der am besten zu dir passt, und beginne noch heute mit dem Bau deiner Website."
+
+#: patterns/pricing-1.php:51
+msgid "Starter"
+msgstr "Starter"
+
+#: patterns/pricing-1.php:55
+msgid "Perfect for individuals and small projects getting started"
+msgstr "Perfekt für Einzelpersonen und kleine Projekte zum Einstieg"
+
+#: patterns/pricing-1.php:65
+msgid "$9"
+msgstr "9 $"
+
+#: patterns/pricing-1.php:69 patterns/pricing-1.php:155 patterns/pricing-1.php:237
+msgid "/month"
+msgstr "/Monat"
+
+#: patterns/pricing-1.php:75 patterns/pricing-1.php:161 patterns/pricing-1.php:243
+msgid "Billed monthly"
+msgstr "Monatliche Abrechnung"
+
+#: patterns/pricing-1.php:87
+msgid "✓ 1 Website"
+msgstr "✓ 1 Website"
+
+#: patterns/pricing-1.php:91
+msgid "✓ 10GB Storage"
+msgstr "✓ 10 GB Speicherplatz"
+
+#: patterns/pricing-1.php:95
+msgid "✓ SSL Certificate"
+msgstr "✓ SSL-Zertifikat"
+
+#: patterns/pricing-1.php:99 patterns/pricing-2.php:109
+msgid "✓ Email Support"
+msgstr "✓ E-Mail-Support"
+
+#: patterns/pricing-1.php:103
+msgid "✓ Basic Templates"
+msgstr "✓ Basis-Templates"
+
+#: patterns/pricing-1.php:131
+msgid "Most Popular"
+msgstr "Am beliebtesten"
+
+#: patterns/pricing-1.php:137
+msgid "Professional"
+msgstr "Professional"
+
+#: patterns/pricing-1.php:141
+msgid "Great for growing businesses and professional websites"
+msgstr "Ideal für wachsende Unternehmen und professionelle Websites"
+
+#: patterns/pricing-1.php:151 patterns/pricing-2.php:57
+msgid "$29"
+msgstr "29 $"
+
+#: patterns/pricing-1.php:173
+msgid "✓ 5 Websites"
+msgstr "✓ 5 Websites"
+
+#: patterns/pricing-1.php:177
+msgid "✓ 100GB Storage"
+msgstr "✓ 100 GB Speicherplatz"
+
+#: patterns/pricing-1.php:181
+msgid "✓ Advanced SSL"
+msgstr "✓ Erweitertes SSL"
+
+#: patterns/pricing-1.php:185 patterns/pricing-2.php:211
+msgid "✓ Priority Support"
+msgstr "✓ Vorrangiger Support"
+
+#: patterns/pricing-1.php:189
+msgid "✓ Premium Templates"
+msgstr "✓ Premium-Templates"
+
+#: patterns/pricing-1.php:193
+msgid "✓ Analytics Dashboard"
+msgstr "✓ Analyse-Dashboard"
+
+#: patterns/pricing-1.php:219 patterns/pricing-2.php:237
+msgid "Enterprise"
+msgstr "Enterprise"
+
+#: patterns/pricing-1.php:223
+msgid "For large organizations with advanced needs"
+msgstr "Für große Organisationen mit erweiterten Anforderungen"
+
+#: patterns/pricing-1.php:233
+msgid "$99"
+msgstr "99 $"
+
+#: patterns/pricing-1.php:255
+msgid "✓ Unlimited Websites"
+msgstr "✓ Unbegrenzte Websites"
+
+#: patterns/pricing-1.php:259
+msgid "✓ 1TB Storage"
+msgstr "✓ 1 TB Speicherplatz"
+
+#: patterns/pricing-1.php:263
+msgid "✓ Enterprise SSL"
+msgstr "✓ Enterprise-SSL"
+
+#: patterns/pricing-1.php:267
+msgid "✓ 24/7 Phone Support"
+msgstr "✓ 24/7-Telefonsupport"
+
+#: patterns/pricing-1.php:271
+msgid "✓ Custom Templates"
+msgstr "✓ Individuelle Templates"
+
+#: patterns/pricing-1.php:275 patterns/pricing-2.php:219
+msgid "✓ Advanced Analytics"
+msgstr "✓ Erweiterte Analysen"
+
+#: patterns/pricing-1.php:279
+msgid "✓ White Label Options"
+msgstr "✓ White-Label-Optionen"
+
+#: patterns/pricing-1.php:288 patterns/pricing-2.php:262
+msgid "Contact Sales"
+msgstr "Vertrieb kontaktieren"
+
+#: patterns/pricing-1.php:303
+msgid "All plans include a 30-day money-back guarantee and can be cancelled anytime. No setup fees or hidden costs."
+msgstr "Alle Tarife haben eine 30-tägige Geld-zurück-Garantie und sind jederzeit kündbar. Keine Einrichtungsgebühren oder versteckten Kosten."
+
+#: patterns/pricing-2.php
+msgctxt "Pattern title"
+msgid "Horizontal Pricing Cards"
+msgstr "Horizontale Preiskarten"
+
+#: patterns/pricing-2.php
+msgctxt "Pattern description"
+msgid "A modern horizontal pricing layout with feature comparison cards"
+msgstr "Ein modernes horizontales Preislayout mit Karten zum Vergleich der Funktionen"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/pricing-2.php:20
+#, php-format
+msgid "Flexible %1$sPricing%2$s Options"
+msgstr "Flexible %1$sPreisoptionen%2$s"
+
+#: patterns/pricing-2.php:25
+msgid "Select the perfect plan for your business needs and scale as you grow."
+msgstr "Wähle den perfekten Tarif für dein Unternehmen aus und passe ihn an, wenn du wächst."
+
+#: patterns/pricing-2.php:41
+msgid "Starter Plan"
+msgstr "Starter-Tarif"
+
+#: patterns/pricing-2.php:45
+msgid "Everything you need to get started with your first project"
+msgstr "Alles, was du für den Start deines ersten Projekts brauchst"
+
+#: patterns/pricing-2.php:61 patterns/pricing-2.php:163
+msgid "/mo"
+msgstr "/Monat"
+
+#: patterns/pricing-2.php:93
+msgid "✓ 10 Projects"
+msgstr "✓ 10 Projekte"
+
+#: patterns/pricing-2.php:101
+msgid "✓ 50GB Storage"
+msgstr "✓ 50 GB Speicherplatz"
+
+#: patterns/pricing-2.php:117
+msgid "✓ Basic Analytics"
+msgstr "✓ Basis-Analysen"
+
+#: patterns/pricing-2.php:137
+msgid "Pro Plan"
+msgstr "Pro-Tarif"
+
+#: patterns/pricing-2.php:141
+msgid "Popular"
+msgstr "Beliebt"
+
+#: patterns/pricing-2.php:147
+msgid "Advanced features for growing teams and businesses"
+msgstr "Erweiterte Funktionen für wachsende Teams und Unternehmen"
+
+#: patterns/pricing-2.php:159
+msgid "$79"
+msgstr "79 $"
+
+#: patterns/pricing-2.php:195
+msgid "✓ Unlimited Projects"
+msgstr "✓ Unbegrenzte Projekte"
+
+#: patterns/pricing-2.php:203
+msgid "✓ 500GB Storage"
+msgstr "✓ 500 GB Speicherplatz"
+
+#: patterns/pricing-2.php:241
+msgid "Custom solutions for large organizations"
+msgstr "Individuelle Lösungen für große Organisationen"
+
+#: patterns/pricing-2.php:251
+msgid "Custom Pricing"
+msgstr "Individuelle Preise"
+
+#: patterns/pricing-2.php:281
+msgid "✓ Everything in Pro"
+msgstr "✓ Alles aus Pro"
+
+#: patterns/pricing-2.php:289
+msgid "✓ Unlimited Storage"
+msgstr "✓ Unbegrenzter Speicherplatz"
+
+#: patterns/pricing-2.php:297
+msgid "✓ Dedicated Manager"
+msgstr "✓ Fester Ansprechpartner"
+
+#: patterns/pricing-2.php:305
+msgid "✓ Custom Integration"
+msgstr "✓ Individuelle Integration"
+
+#: patterns/services-1.php
+msgctxt "Pattern title"
+msgid "Modern Service Grid"
+msgstr "Modernes Raster für Leistungen"
+
+#: patterns/services-1.php
+msgctxt "Pattern description"
+msgid "A modern three-column service grid with icons and detailed descriptions"
+msgstr "Ein modernes dreispaltiges Raster für Leistungen mit Icons und ausführlichen Beschreibungen"
+
+#: patterns/services-1.php:22
+msgid "Our Services"
+msgstr "Unsere Leistungen"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/services-1.php:32
+#, php-format
+msgid "Solutions Tailored for Your %1$sSuccess%2$s"
+msgstr "Maßgeschneiderte Lösungen für deinen %1$sErfolg%2$s"
+
+#: patterns/services-1.php:37
+msgid "From concept to execution, we provide comprehensive services designed to help your business thrive in the digital landscape."
+msgstr "Vom Konzept bis zur Umsetzung bieten wir umfassende Leistungen, mit denen dein Unternehmen in der digitalen Welt erfolgreich ist."
+
+#: patterns/services-1.php:57
+msgid "Web Development"
+msgstr "Webentwicklung"
+
+#: patterns/services-1.php:61
+msgid "Custom websites and web applications built with modern technologies. Responsive, fast, and scalable solutions for your business needs."
+msgstr "Individuelle Websites und Webanwendungen, entwickelt mit modernen Technologien. Responsive, schnelle und skalierbare Lösungen für dein Unternehmen."
+
+#: patterns/services-1.php:71
+msgid "✓ Custom Design"
+msgstr "✓ Individuelles Design"
+
+#: patterns/services-1.php:75
+msgid "✓ Mobile Responsive"
+msgstr "✓ Mobil optimiert"
+
+#: patterns/services-1.php:79
+msgid "✓ SEO Optimized"
+msgstr "✓ SEO-optimiert"
+
+#: patterns/services-1.php:101
+msgid "Digital Marketing"
+msgstr "Digitales Marketing"
+
+#: patterns/services-1.php:105
+msgid "Strategic digital marketing campaigns that drive engagement and conversions. From social media to PPC, we cover all channels."
+msgstr "Strategische Kampagnen im digitalen Marketing, die Interaktion und Conversions fördern. Von Social Media bis PPC decken wir alle Kanäle ab."
+
+#: patterns/services-1.php:115
+msgid "✓ Social Media Strategy"
+msgstr "✓ Social-Media-Strategie"
+
+#: patterns/services-1.php:119
+msgid "✓ PPC Advertising"
+msgstr "✓ PPC-Werbung"
+
+#: patterns/services-1.php:123
+msgid "✓ Analytics & Reporting"
+msgstr "✓ Analysen und Berichte"
+
+#: patterns/services-1.php:145
+msgid "Security & Maintenance"
+msgstr "Sicherheit und Wartung"
+
+#: patterns/services-1.php:149
+msgid "Comprehensive security monitoring and maintenance services to keep your website secure, updated, and performing at its best."
+msgstr "Umfassende Sicherheitsüberwachung und Wartung, damit deine Website sicher, aktuell und leistungsfähig bleibt."
+
+#: patterns/services-1.php:159
+msgid "✓ 24/7 Monitoring"
+msgstr "✓ 24/7-Überwachung"
+
+#: patterns/services-1.php:163
+msgid "✓ Regular Backups"
+msgstr "✓ Regelmäßige Backups"
+
+#: patterns/services-1.php:167
+msgid "✓ Performance Optimization"
+msgstr "✓ Performance-Optimierung"
+
+#: patterns/testimonials-1.php
+msgctxt "Pattern title"
+msgid "Testimonials Grid"
+msgstr "Raster mit Referenzen"
+
+#: patterns/testimonials-1.php
+msgctxt "Pattern description"
+msgid "A three-column testimonials grid"
+msgstr "Ein dreispaltiges Raster mit Referenzen"
+
+#. translators: %1$s and %2$s: opening and closing tag of the highlighted words.
+#: patterns/testimonials-1.php:32
+#, php-format
+msgid "What Our %1$sCustomers%2$s Are Saying"
+msgstr "Was unsere %1$sKunden%2$s sagen"
+
+#: patterns/testimonials-1.php:37
+msgid "Don't just take our word for it. Here's what real customers have to say about their experience with DigiFlash."
+msgstr "Verlass dich nicht nur auf unser Wort. Das sagen echte Kunden über ihre Erfahrung mit DigiFlash."
+
+#: patterns/testimonials-1.php:59
+msgid "\"DigiFlash completely transformed our website. The design is stunning, and our conversion rates have increased by 40%. Best investment we've made!\""
+msgstr "„DigiFlash hat unsere Website komplett verwandelt. Das Design ist beeindruckend, und unsere Conversion-Raten sind um 40 % gestiegen. Die beste Investition, die wir je gemacht haben!“"
+
+#: patterns/testimonials-1.php:81
+msgid "CEO, TechStartup"
+msgstr "CEO, TechStartup"
+
+#: patterns/testimonials-1.php:107
+msgid "\"The customization options are incredible. We were able to create a unique design that perfectly represents our brand identity.\""
+msgstr "„Die Möglichkeiten zur Anpassung sind unglaublich. Wir konnten ein einzigartiges Design erstellen, das unsere Markenidentität perfekt widerspiegelt.“"
+
+#: patterns/testimonials-1.php:119 patterns/testimonials-1.php:125
+msgid "Michael Chen"
+msgstr "Michael Chen"
+
+#: patterns/testimonials-1.php:155
+msgid "\"Outstanding support and documentation. The team goes above and beyond to help you succeed. Highly recommended!\""
+msgstr "„Hervorragender Support und tolle Dokumentation. Das Team tut alles, damit du erfolgreich bist. Sehr empfehlenswert!“"
+
+#: patterns/testimonials-1.php:177
+msgid "Marketing Manager"
+msgstr "Marketing-Managerin"
+
+#: patterns/testimonials-1.php:207
+msgid "\"Lightning fast loading times and beautiful responsive design. Our mobile traffic engagement has doubled since switching to DigiFlash.\""
+msgstr "„Blitzschnelle Ladezeiten und ein schönes responsives Design. Die Interaktion unserer mobilen Besucher hat sich seit dem Wechsel zu DigiFlash verdoppelt.“"
+
+#: patterns/testimonials-1.php:219 patterns/testimonials-1.php:225
+msgid "David Kim"
+msgstr "David Kim"
+
+#: patterns/testimonials-1.php:229
+msgid "E-commerce Owner"
+msgstr "Inhaber eines Onlineshops"
+
+#: patterns/testimonials-1.php:255
+msgid "\"The block patterns saved us weeks of design work. Professional results without the hefty price tag of custom development.\""
+msgstr "„Die Block-Vorlagen haben uns wochenlange Designarbeit erspart. Professionelle Ergebnisse ohne den hohen Preis einer individuellen Entwicklung.“"
+
+#: patterns/testimonials-1.php:267 patterns/testimonials-1.php:273
+msgid "Lisa Thompson"
+msgstr "Lisa Thompson"
+
+#: patterns/testimonials-1.php:277
+msgid "Freelance Designer"
+msgstr "Freiberufliche Designerin"
+
+#: patterns/testimonials-1.php:303
+msgid "\"Exceptional theme with regular updates and new features. The value for money is unbeatable in today's market.\""
+msgstr "„Ein außergewöhnliches Theme mit regelmäßigen Updates und neuen Funktionen. Das Preis-Leistungs-Verhältnis ist auf dem heutigen Markt unschlagbar.“"
+
+#: patterns/testimonials-1.php:315 patterns/testimonials-1.php:321
+msgid "James Wilson"
+msgstr "James Wilson"
+
+#: patterns/testimonials-1.php:325
+msgid "Agency Owner"
+msgstr "Agenturinhaber"
+
+#: patterns/testimonials-2.php
+msgctxt "Pattern title"
+msgid "Single Testimonial Centered"
+msgstr "Einzelne Referenz, zentriert"
+
+#: patterns/testimonials-2.php
+msgctxt "Pattern description"
+msgid "A single centered testimonial with image, quote, name and website"
+msgstr "Eine einzelne zentrierte Referenz mit Bild, Zitat, Name und Website"
+
+#: patterns/testimonials-2.php:16
+msgid "Customer testimonial"
+msgstr "Kundenreferenz"
+
+#: patterns/testimonials-2.php:22
+msgid "DigiFlash has completely transformed the way we build websites. The performance is outstanding, and our clients couldn't be happier with the results. It's become an essential tool in our agency."
+msgstr "DigiFlash hat die Art, wie wir Websites bauen, komplett verändert. Die Performance ist hervorragend, und unsere Kunden könnten mit den Ergebnissen nicht zufriedener sein. Es ist zu einem unverzichtbaren Werkzeug in unserer Agentur geworden."
+
+#: patterns/testimonials-2.php:30
+msgid "Michael Anderson"
+msgstr "Michael Anderson"
+
+#: patterns/testimonials-2.php:34
+msgid "Creative Agency Pro"
+msgstr "Creative Agency Pro"
+
+#: theme.json
+msgctxt "Style variation name"
+msgid "DigiFlash"
+msgstr "DigiFlash"
+
+#: theme.json
+msgctxt "Style variation description"
+msgid "A modern WordPress block theme with beautiful design"
+msgstr "Ein modernes Block-Theme für WordPress mit schönem Design"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr "1"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr "2"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr "3"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr "4"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr "5"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr "6"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Primary Gradient"
+msgstr "Primärer Farbverlauf"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Primary Radial"
+msgstr "Primär radial"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Primary Diagonal"
+msgstr "Primär diagonal"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "Primär"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Primary Dark"
+msgstr "Primär dunkel"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr "Dunkel"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Akzent"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Accent Light"
+msgstr "Akzent hell"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Background"
+msgstr "Hintergrund"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Light"
+msgstr "Hell"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Text Muted"
+msgstr "Text gedämpft"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Neutral"
+msgstr "Neutral"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Success"
+msgstr "Erfolg"
+
+#: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
+msgctxt "Color name"
+msgid "Error"
+msgstr "Fehler"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Klein"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Mittel"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Groß"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr "Extragroß"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Extra Large"
+msgstr "Extra-extragroß"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Font"
+msgstr "Systemschrift"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Serif"
+msgstr "Serifen"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr "Monospace"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Natural"
+msgstr "Natürlich"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Deep"
+msgstr "Tief"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Sharp"
+msgstr "Scharf"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Outlined"
+msgstr "Umriss"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Crisp"
+msgstr "Hart"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Header"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Footer"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr "Leer"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "No Title & Spacing"
+msgstr "Ohne Titel und Abstand"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "No Title"
+msgstr "Ohne Titel"
+
+#: styles/autumn-leaves.json
+msgctxt "Style variation name"
+msgid "Autumn Leaves"
+msgstr "Herbstlaub"
+
+#: styles/cherry-blossom.json
+msgctxt "Style variation name"
+msgid "Cherry Blossom"
+msgstr "Kirschblüte"
+
+#: styles/cosmic-purple.json
+msgctxt "Style variation name"
+msgid "Cosmic Purple"
+msgstr "Kosmisches Violett"
+
+#: styles/crimson-fire.json
+msgctxt "Style variation name"
+msgid "Crimson Fire"
+msgstr "Karminrotes Feuer"
+
+#: styles/deep-ocean.json
+msgctxt "Style variation name"
+msgid "Deep Ocean"
+msgstr "Tiefer Ozean"
+
+#: styles/desert-dusk.json
+msgctxt "Style variation name"
+msgid "Desert Dusk"
+msgstr "Wüstendämmerung"
+
+#: styles/electric-vibes.json
+msgctxt "Style variation name"
+msgid "Electric Vibes"
+msgstr "Elektrisierende Stimmung"
+
+#: styles/emerald-dream.json
+msgctxt "Style variation name"
+msgid "Emerald Dream"
+msgstr "Smaragdtraum"
+
+#: styles/fresh-mint.json
+msgctxt "Style variation name"
+msgid "Fresh Mint"
+msgstr "Frische Minze"
+
+#: styles/midnight-steel.json
+msgctxt "Style variation name"
+msgid "Midnight Steel"
+msgstr "Mitternachtsstahl"
+
+#: styles/natures-call.json
+msgctxt "Style variation name"
+msgid "Nature's Call"
+msgstr "Ruf der Natur"
+
+#: styles/rose-gold.json
+msgctxt "Style variation name"
+msgid "Rose Gold"
+msgstr "Roségold"
+
+#: styles/royal-gold.json
+msgctxt "Style variation name"
+msgid "Royal Gold"
+msgstr "Königsgold"
+
+#: styles/sunset-glow.json
+msgctxt "Style variation name"
+msgid "Sunset Glow"
+msgstr "Abendrot"
+
+#: styles/warm-amber.json
+msgctxt "Style variation name"
+msgid "Warm Amber"
+msgstr "Warmer Bernstein"

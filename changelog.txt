@@ -1,5 +1,11 @@
 *** DigiFlash Changelog ***
 
+v1.3.0
+- Added: DigiFlash is translated into French, German, Spanish and Italian, and the texts of its templates can be translated too.
+- Added: Without DigiFlash Pro, the DigiFlash screen shows a box about DigiBundle that each admin can hide, and one Pro option appears locked with a link to it.
+- Updated: Support opens the WordPress.org forum, or the support page of your digihold.me account while a license covers this site.
+- Removed: The notice that asked for a review on WordPress.org.
+
 v1.2.0
 - Added: Three mobile menus for the Navigation block on WordPress 7.0 and newer, Light, Dark and Side drawer, picked under Overlay template in the settings of the menu. They show the menu of your header with its submenus open.
 - Fixed: Submenu links inside a mobile menu now have space between them.

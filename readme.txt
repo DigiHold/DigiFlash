@@ -4,14 +4,33 @@ Contributors: digihold
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
-DigiFlash is a modern, high-performance WordPress block theme built for speed, flexibility, and full-site editing. Designed for seamless customization, it offers a wide library of pre-designed block patterns and layout options that let you build unique, visually striking websites without code.
 
-Whether you’re creating a blog, business site, startup landing page, agency portfolio, or a full-featured online store, DigiFlash adapts to your needs with ease. It includes support for WooCommerce and DigiCommerce, beautiful color palettes, and responsive design out of the box. With optimized performance, clean design, and full compatibility with WordPress’s latest block editor features, DigiFlash empowers you to create fast, elegant, and scalable websites in minutes.
+DigiFlash is a WordPress block theme made for full site editing. You change the header, the footer and every template in the site editor, with the same blocks as your pages.
+
+The [DigiFlash page](https://digihold.me/wordpress-fse-theme/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digiflash) shows the theme in pictures and compares the free version with Pro in a table.
+
+DigiFlash comes with:
+
+* 11 templates, from the home page to the search results and the 404 page.
+* 16 block patterns for the sections most sites need, such as a hero, a list of services, a pricing table, testimonials and a FAQ.
+* 15 style variations, which change the colors of the whole site in one click.
+* 3 mobile menus for the Navigation block on WordPress 7.0 and newer, called Light, Dark and Side drawer.
+* Support for WooCommerce and DigiCommerce shops.
+* Translations into French, German, Spanish and Italian.
+
+DigiFlash Pro is a plugin that adds a larger pattern library, an AI writer in the block editor, code snippets and a custom login page to the theme. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digiflash), one license for the Pro version of all 14 Digi products, 12 plugins and 2 themes.
+
+== Installation ==
+
+1. Visit "Appearance > Themes > Add New"
+2. Search for "DigiFlash"
+3. Install and activate
+4. Open "Appearance > Editor" to change the templates and pick a style variation
 
 == Copyright ==
 

@@ -1,7 +1,7 @@
 # DigiFlash 1.2.0, fr_FR
 msgid ""
 msgstr ""
-"Project-Id-Version: DigiFlash 1.2.0\n"
+"Project-Id-Version: DigiFlash 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
 "POT-Creation-Date: 2026-12-25T16:18:25+00:00\n"
 "PO-Revision-Date: 2026-12-25T16:38:36+00:00\n"
@@ -26,8 +26,8 @@ msgstr "https://digihold.me/wordpress-fse-theme/"
 
 #. Description of the theme
 #: style.css
-msgid "DigiFlash is a modern, high-performance WordPress block theme built for speed, flexibility, and full-site editing. Designed for seamless customization, it offers a wide library of pre-designed block patterns and layout options that let you build unique, visually striking websites without code. Whether you’re creating a blog, business site, startup landing page, agency portfolio, or a full-featured online store, DigiFlash adapts to your needs with ease. It includes support for WooCommerce and DigiCommerce, beautiful color palettes, and responsive design out of the box. With optimized performance, clean design, and full compatibility with WordPress’s latest block editor features, DigiFlash empowers you to create fast, elegant, and scalable websites in minutes."
-msgstr "DigiFlash est un thème WordPress moderne et performant basé sur des blocs, conçu pour la rapidité, la souplesse et l’édition de site. Pensé pour se personnaliser sans effort, il offre une vaste bibliothèque de compositions de blocs prêtes à l’emploi et d’options de mise en page pour créer sans code des sites uniques et visuellement marquants. Blog, site d’entreprise, page d’atterrissage de startup, portfolio d’agence ou boutique en ligne complète : DigiFlash s’adapte facilement à vos besoins. Il prend en charge WooCommerce et DigiCommerce et propose d’emblée de belles palettes de couleurs et un design responsive. Avec ses performances optimisées, son design épuré et sa compatibilité totale avec les dernières fonctionnalités de l’éditeur de blocs de WordPress, DigiFlash vous permet de créer en quelques minutes des sites rapides, élégants et évolutifs."
+msgid "DigiFlash is a WordPress block theme made for full site editing. You change the header, the footer and every template in the site editor, with the same blocks as your pages. It comes with 16 block patterns, 15 style variations and 3 mobile menus, and it supports WooCommerce and DigiCommerce shops."
+msgstr "DigiFlash est un thème WordPress basé sur des blocs, fait pour l’édition de site. Vous modifiez l’en-tête, le pied de page et chaque modèle dans l’éditeur de site, avec les mêmes blocs que vos pages. Il contient 16 compositions de blocs, 15 variations de style et 3 menus mobiles, et il prend en charge les boutiques WooCommerce et DigiCommerce."
 
 #. Author of the theme
 #: style.css

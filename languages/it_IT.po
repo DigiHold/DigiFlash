@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFlash 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
-"POT-Creation-Date: 2026-12-25T10:02:46+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:03:26+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:54+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: it_IT\n"
 "Language: it_IT\n"
@@ -53,7 +53,7 @@ msgstr "Sezioni hero accattivanti per fare un'ottima prima impressione"
 
 #: functions.php:161 patterns/cta-2.php:120
 msgid "Features"
-msgstr "Caratteristiche"
+msgstr "Funzionalità"
 
 #: functions.php:162
 msgid "Showcase your product or service features effectively"

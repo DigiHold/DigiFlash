@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFlash 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
-"POT-Creation-Date: 2026-12-25T10:02:46+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:03:26+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:54+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: fr_FR\n"
 "Language: fr_FR\n"
@@ -101,7 +101,7 @@ msgstr "Inspirez confiance avec des avis et des témoignages clients"
 
 #: functions.php:215
 msgid "Pricing"
-msgstr "Tarification"
+msgstr "Tarifs"
 
 #: functions.php:216
 msgid "Display pricing plans and subscription options effectively"
@@ -173,7 +173,7 @@ msgstr "Vendez des produits numériques, des services et des cours depuis votre 
 
 #: includes/admin/dashboard.php:40 includes/class-digiflash-dashboard.php:139
 msgid "Active"
-msgstr "Actif"
+msgstr "Active"
 
 #: includes/admin/dashboard.php:41
 msgid "Installed, not active"
@@ -519,7 +519,7 @@ msgstr "Équipe experte"
 
 #: patterns/about-2.php:178
 msgid "Fast Delivery"
-msgstr "Livraison rapide"
+msgstr "Délais courts"
 
 #: patterns/about-2.php:182
 msgid "Quality Code"
@@ -597,7 +597,7 @@ msgstr "Bureau 456"
 
 #: patterns/contact-1.php:71
 msgid "New York, NY 10001"
-msgstr "New York, NY 10001"
+msgstr "75001 Paris"
 
 #: patterns/contact-1.php:91
 msgid "Phone Number"
@@ -737,7 +737,7 @@ msgstr "✓ Essai de 14 jours"
 
 #: patterns/cta-2.php:64
 msgid "10k+"
-msgstr "10 k+"
+msgstr "10 000+"
 
 #: patterns/cta-2.php:68
 msgid "Active Users"
@@ -791,7 +791,7 @@ msgstr "Pas du tout ! DigiFlash est conçu pour l’éditeur de blocs de WordPr
 
 #: patterns/faq-1.php:56
 msgid "Is the theme mobile-responsive?"
-msgstr "Le thème est-il responsive sur mobile ?"
+msgstr "Le thème s’adapte-t-il aux mobiles ?"
 
 #: patterns/faq-1.php:60
 msgid "Yes, DigiFlash is built with a mobile-first approach and looks fantastic on all devices. The theme automatically adapts to different screen sizes, ensuring your website looks professional on smartphones, tablets, and desktop computers."
@@ -1489,7 +1489,7 @@ msgstr "Responsable marketing"
 
 #: patterns/testimonials-1.php:207
 msgid "\"Lightning fast loading times and beautiful responsive design. Our mobile traffic engagement has doubled since switching to DigiFlash.\""
-msgstr "« Un chargement ultrarapide et un magnifique design responsive. L’engagement de notre trafic mobile a doublé depuis notre passage à DigiFlash. »"
+msgstr "« Un chargement ultrarapide et un magnifique design responsive. L’engagement sur mobile a doublé depuis notre passage à DigiFlash. »"
 
 #: patterns/testimonials-1.php:219 patterns/testimonials-1.php:225
 msgid "David Kim"
@@ -1622,12 +1622,12 @@ msgstr "Sombre"
 #: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
 msgctxt "Color name"
 msgid "Accent"
-msgstr "Accentuation"
+msgstr "Accent"
 
 #: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
 msgctxt "Color name"
 msgid "Accent Light"
-msgstr "Accentuation claire"
+msgstr "Accent clair"
 
 #: theme.json styles/autumn-leaves.json styles/cherry-blossom.json styles/cosmic-purple.json styles/crimson-fire.json styles/deep-ocean.json styles/desert-dusk.json styles/electric-vibes.json styles/emerald-dream.json styles/fresh-mint.json styles/midnight-steel.json styles/natures-call.json styles/rose-gold.json styles/royal-gold.json styles/sunset-glow.json styles/warm-amber.json
 msgctxt "Color name"
@@ -1697,7 +1697,7 @@ msgstr "Avec empattement"
 #: theme.json
 msgctxt "Font family name"
 msgid "Monospace"
-msgstr "Chasse fixe"
+msgstr "Monospace"
 
 #: theme.json
 msgctxt "Shadow name"
@@ -1782,7 +1782,7 @@ msgstr "Crépuscule du désert"
 #: styles/electric-vibes.json
 msgctxt "Style variation name"
 msgid "Electric Vibes"
-msgstr "Vibrations électriques"
+msgstr "Ambiance électrique"
 
 #: styles/emerald-dream.json
 msgctxt "Style variation name"

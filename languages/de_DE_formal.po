@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFlash 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digiflash\n"
-"POT-Creation-Date: 2026-12-25T10:02:46+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:03:26+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:54+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: de_DE_formal\n"
 "Language: de_DE_formal\n"
@@ -353,7 +353,7 @@ msgstr "Rezension"
 #: includes/class-digiflash-review-notice.php:106
 #, php-format
 msgid "You have used DigiFlash for at least two weeks. If it helps you, %s helps other people find it."
-msgstr "Sie nutzen DigiFlash seit mindestens zwei Wochen. Wenn es Ihnen hilft, hilft %s anderen, es zu finden."
+msgstr "Sie nutzen DigiFlash seit mindestens zwei Wochen. Wenn es Ihnen nützt, hilft %s anderen, es zu finden."
 
 #: includes/class-digiflash-review-notice.php:107
 msgid "a review on WordPress.org"
@@ -1237,7 +1237,7 @@ msgstr "✓ Unbegrenzte Websites"
 
 #: patterns/pricing-1.php:259
 msgid "✓ 1TB Storage"
-msgstr "✓ 1 TB Speicherplatz"
+msgstr "✓ 1 TB Speicherplatz"
 
 #: patterns/pricing-1.php:263
 msgid "✓ Enterprise SSL"

@@ -73,6 +73,9 @@ if ( ! function_exists( 'digiflash_theme_support' ) ) :
 	 * Adds theme support.
 	 */
 	function digiflash_theme_support() {
+		// Translations shipped with the theme, until the ones of WordPress.org are installed.
+		load_theme_textdomain( 'digiflash', get_template_directory() . '/languages' );
+
 		add_theme_support( 'post-formats', array( 'aside', 'audio', 'chat', 'gallery', 'image', 'link', 'quote', 'status', 'video' ) );
 
 		add_theme_support(

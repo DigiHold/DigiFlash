@@ -24,7 +24,7 @@
 		<div class="wp-block-buttons" style="margin-top:var(--wp--preset--spacing--50)">
 			<!-- wp:button {"backgroundColor":"primary","textColor":"white","style":{"border":{"radius":"50px"},"spacing":{"padding":{"top":"1.25rem","bottom":"1.25rem","left":"3rem","right":"3rem"}},"typography":{"fontWeight":"600"}},"fontSize":"large"} -->
 			<div class="wp-block-button">
-				<a class="wp-block-button__link has-white-color has-primary-background-color has-text-color has-background has-large-font-size has-custom-font-size wp-element-button" style="border-radius:50px;padding-top:1.25rem;padding-right:3rem;padding-bottom:1.25rem;padding-left:3rem;font-weight:600">Get Started Free</a>
+				<a class="wp-block-button__link has-white-color has-primary-background-color has-text-color has-background has-large-font-size has-custom-font-size wp-element-button" style="border-radius:50px;padding-top:1.25rem;padding-right:3rem;padding-bottom:1.25rem;padding-left:3rem;font-weight:600"><?php esc_html_e( 'Get Started Free', 'digiflash' ); ?></a>
 			</div>
 			<!-- /wp:button -->
 		</div>

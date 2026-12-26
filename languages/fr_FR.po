@@ -224,8 +224,8 @@ msgid "For sites that want more patterns and an AI writer in the editor."
 msgstr "Pour les sites qui veulent davantage de compositions et un outil de rédaction IA dans l’éditeur."
 
 #: includes/admin/dashboard.php:97
-msgid "In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days."
-msgstr "Dans DigiBundle avec 8 autres produits Pro, à partir de 129 $ par an, avec remboursement intégral possible pendant 30 jours."
+msgid "In DigiBundle with 13 other Pro products, from $129 a year, with a full refund within 30 days."
+msgstr "Dans DigiBundle avec 13 autres produits Pro, à partir de 129 $ par an, avec remboursement intégral possible pendant 30 jours."
 
 #: includes/admin/dashboard.php:98
 msgid "See DigiBundle"

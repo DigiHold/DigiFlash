@@ -94,7 +94,7 @@ $config    = $dashboard->get_plugins();
 			<aside class="digiflash-upgrade" aria-label="<?php esc_attr_e( 'DigiFlash Pro', 'digiflash' ); ?>">
 				<p class="digiflash-upgrade-title"><?php esc_html_e( 'DigiFlash Pro', 'digiflash' ); ?></p>
 				<p><?php esc_html_e( 'For sites that want more patterns and an AI writer in the editor.', 'digiflash' ); ?></p>
-				<p class="digiflash-upgrade-price"><?php esc_html_e( 'In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days.', 'digiflash' ); ?></p>
+				<p class="digiflash-upgrade-price"><?php esc_html_e( 'In DigiBundle with 13 other Pro products, from $129 a year, with a full refund within 30 days.', 'digiflash' ); ?></p>
 				<a class="digiflash-button" href="https://digihold.me/pricing/?utm_source=digiflash&amp;utm_medium=dashboard" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See DigiBundle', 'digiflash' ); ?></a>
 				<a class="digiflash-upgrade-hide" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=digiflash_hide_upgrade' ), 'digiflash_hide_upgrade' ) ); ?>"><?php esc_html_e( 'Hide this box', 'digiflash' ); ?></a>
 			</aside>

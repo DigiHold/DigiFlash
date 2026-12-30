@@ -23,7 +23,7 @@ DigiFlash comes with:
 * Support for WooCommerce and DigiCommerce shops.
 * Translations into French, German, Spanish and Italian.
 
-DigiFlash Pro is a plugin that adds a larger pattern library, an AI writer in the block editor, code snippets and a custom login page to the theme. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digiflash), one license for the Pro version of all 16 Digi products, 14 plugins and 2 themes.
+DigiFlash Pro is a plugin that adds a larger pattern library, an AI writer in the block editor, code snippets and a custom login page to the theme. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digiflash), one license for the Pro version of all 17 Digi products, 15 plugins and 2 themes.
 
 == Installation ==
 

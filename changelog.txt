@@ -1,5 +1,8 @@
 *** DigiFlash Changelog ***
 
+v1.3.1
+- Fixed: When the language pack of WordPress.org doesn't have the newest texts of DigiFlash yet, they show in your language, where they would have stayed in English.
+
 v1.3.0
 - Added: DigiFlash is translated into French, German, Spanish and Italian, and the texts of its templates can be translated too.
 - Added: Without DigiFlash Pro, the DigiFlash screen shows a box about DigiBundle that each admin can hide, and one Pro option appears locked with a link to it.

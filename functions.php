@@ -66,6 +66,21 @@ function digiflash_enqueue_site_editor_pro_button( $hook_suffix ) {
 }
 add_action( 'admin_enqueue_scripts', 'digiflash_enqueue_site_editor_pro_button' );
 
+/**
+ * Gives the texts that the language pack of WordPress.org doesn't have yet. WordPress loads the pack in place of the
+ * file shipped with the theme, so a text newer than the pack would show in English.
+ */
+function digiflash_complete_language_pack() {
+	$locale = determine_locale();
+	$pack   = WP_LANG_DIR . '/themes/digiflash-' . $locale . '.mo';
+	if ( is_readable( $pack ) ) {
+		load_textdomain( 'digiflash', $pack );
+		load_textdomain( 'digiflash', get_template_directory() . '/languages/' . $locale . '.mo' );
+	}
+}
+add_action( 'init', 'digiflash_complete_language_pack', 0 );
+add_action( 'change_locale', 'digiflash_complete_language_pack', 0 );
+
 // Adds theme support.
 if ( ! function_exists( 'digiflash_theme_support' ) ) :
 	/**
